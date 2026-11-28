@@ -102,6 +102,22 @@ curl -s "https://graph.facebook.com/v21.0/1002263869569248/subscribed_apps" -H "
 ```
 Attendu : la liste des applications abonnées, dont `Wavefi`.
 
+## 4 bis. Interroger le catalogue Dodo (état réel des produits)
+
+Clé **live** dans Dodo → Développeur → Clés API (elle commence par `dodo_live_`). Depuis PowerShell :
+
+```powershell
+curl.exe -s "https://live.dodopayments.com/products" -H "Authorization: Bearer TA_CLE_API"
+```
+
+Renvoie le **JSON de tous les produits non archivés**, avec pour chacun son identifiant, son prix, sa
+devise et son intervalle de facturation (`payment_frequency_interval` : `Month` ou `Year`).
+
+**Pourquoi passer par l'API :** le tableau de bord affiche « 2 produits actifs » alors que l'API en
+renvoie 10 — le compteur induit en erreur. L'API est la seule source fiable sur l'état du catalogue.
+
+⚠️ Ne jamais coller la clé API dans une conversation ou un document : elle donne accès au compte.
+
 ## 5. Où sont les secrets
 
 Lovable → projet → **Secrets**. Attention : les valeurs sont **en écriture seule** — une fois
