@@ -137,8 +137,10 @@ Les 10 produits ci-dessus sont tous proposables à l'achat.
 
 1. **Les abonnements annuels sont bien annuels.** `payment_frequency_interval` = `Year` pour les
    trois offres 12 mois — aucun risque de prélèvement mensuel de 862 920 XPF.
-2. **Les produits FenuaFact sont dans le compte Dodo de WaveFi.** Si FenuaFact devient une activité
-   séparée, il faudra les isoler, sinon les revenus des deux produits se mélangent.
+2. **Les produits FenuaFact sont dans le compte Dodo de WaveFi — et c'est voulu.**
+   **Décision de Norbert, 28/11/2026 :** FenuaFact et WaveFi appartiennent tous deux à
+   **KaiWeb Marketing**, et les regrouper dans un seul compte Dodo est **préférable d'un point de vue
+   comptable** pour l'entité. Ne pas proposer de les séparer, ne pas relancer la question.
 
 **Méthode à retenir :** pour connaître l'état réel du catalogue, interroger l'API — pas le tableau de
 bord. Commande dans `COMMANDES_TECHNIQUES.md`.
@@ -177,3 +179,7 @@ bord. Commande dans `COMMANDES_TECHNIQUES.md`.
    `produit_dodo_inconnu` et une réponse `ok`.
 
 **Règle :** un identifiant inconnu n'agit jamais. Il se trace, et c'est tout.
+
+**Produits FenuaFact — décision du 28/11/2026 :** ils restent dans le compte Dodo de KaiWeb Marketing.
+La trace `produit_dodo_inconnu` qu'ils déclenchent côté WaveFi est donc **normale et attendue** : c'est
+un journal, pas une alerte. Aucun isolement de compte n'est prévu.
