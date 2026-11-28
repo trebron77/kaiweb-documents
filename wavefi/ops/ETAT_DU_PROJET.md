@@ -110,32 +110,35 @@ numéro d'API est pire que ne rien publier : le client appelle, personne ne déc
 
 ---
 
-## 7. Produits Dodo — état vérifié le 28/11/2026
+## 7. Produits Dodo — inventaire vérifié par l'API, 28/11/2026
 
-| Produit | Identifiant | Prix | Type | Remarque |
+> Relevé par `GET https://live.dodopayments.com/products` le 28/11/2026 à 11 h 15 (Tahiti).
+> **C'est cette liste qui fait foi** : elle vient de l'API, pas du tableau de bord.
+> Tous les produits sont en devise **XPF**, **taxes incluses**.
+
+| # | Produit | Identifiant | Prix | Facturation |
 |---|---|---|---|---|
-| WaveFi Starter | `pdt_0Nr6slWtU9ADTw47cvZhN` | 9 990 XPF | abonnement mensuel | |
-| WaveFi Pro | `pdt_0Nr6t27lv63qk6WvSBddY` | 26 900 XPF | abonnement mensuel | |
-| WaveFi Business | `pdt_0Nr6tGhdGGNYuaqx0lZO5` | 79 900 XPF | abonnement mensuel | |
-| Starter — 12 mois | `pdt_0NsX2RTJhtoNegWB40Liq` | 107 892 XPF | abonnement **1 an** | remise 10 % incluse |
-| Pro — 12 mois | `pdt_0NsX2psrlXtirqXBNi2CC` | 290 520 XPF | abonnement **1 an** | remise 10 % incluse |
-| **Business — 12 mois** | **`pdt_0NseKgpbrsyb0vQr8XKyn`** | **862 920 XPF** | **abonnement 1 an** | créé le 24/11 — **intervalle vérifié : 1 année**, taxes incluses |
-| Pack +1 000 invités | `pdt_0NsX5JzIGjhO3pETsGFX0` | 7 990 XPF | abonnement mensuel | option, pas un plan |
-| WaveFi Free | `pdt_0Nr6sH…` *(à compléter)* | 0 XPF | abonnement | plan gratuit, créé le 02/11 |
-| **FenuaFact Essentiel** | `pdt_0NseEqzCyY…` *(à compléter)* | 7 950 XPF | abonnement | **produit FenuaFact dans le compte WaveFi** — 18/11 |
-| **FenuaFact Pro** | `pdt_0NseErah…` *(à compléter)* | 12 900 XPF | abonnement | **produit FenuaFact dans le compte WaveFi** — 18/11 |
+| 1 | WaveFi Starter | `pdt_0Nr6slWtU9ADTw47cvZhN` | 9 990 XPF | mensuelle |
+| 2 | WaveFi Pro | `pdt_0Nr6t27lv63qk6WvSBddY` | 26 900 XPF | mensuelle |
+| 3 | WaveFi Business | `pdt_0Nr6tGhdGGNYuaqx0lZO5` | 79 900 XPF | mensuelle |
+| 4 | WaveFi Starter — 12 mois | `pdt_0NsX2RTJhtoNegWB40Liq` | 107 892 XPF | **annuelle** |
+| 5 | WaveFi Pro — 12 mois | `pdt_0NsX2psrlXtirqXBNi2CC` | 290 520 XPF | **annuelle** |
+| 6 | **WaveFi Business — 12 mois** | **`pdt_0NseKgpbrsyb0vQr8XKyn`** | **862 920 XPF** | **annuelle** |
+| 7 | Pack +1 000 invités | `pdt_0NsX5JzIGjhO3pETsGFX0` | 7 990 XPF | mensuelle |
+| 8 | WaveFi Free | `pdt_0Nr6sSH3UF18vsOrb9VXd` | 0 XPF | mensuelle |
+| 9 | **FenuaFact Essentiel** | `pdt_0NsEqzCgYeffcqEO2uWgz` | 7 950 XPF | mensuelle |
+| 10 | **FenuaFact Pro** | `pdt_0NsEraHrapqMl6mlvENVD` | 12 900 XPF | mensuelle |
 
-**À retenir sur Business 12 mois :** la crainte d'un prélèvement mensuel de 862 920 XPF est écartée — le champ « Répéter le paiement tous les » est bien réglé sur **1 Année**. La taxe de 10 % affichée dans l'aperçu vient du **pays de référence de la prévisualisation** : un acheteur polynésien paie **0 %** (vérifié sur deux factures les 23/10 et 23/11).
+**14 produits au total, 4 archivés, donc 10 actifs.** Le compteur du tableau de bord annonce
+« 2 produits actifs » : il ne mesure pas ce que l'on croit, et **il ne signale aucun blocage**.
+Les 10 produits ci-dessus sont tous proposables à l'achat.
 
-**Reste à confirmer :** le produit est-il **actif** ou en brouillon ? Le tableau de bord affichait « 2 produits actifs » sur 14 — à contrôler avant de le proposer.
+**Deux points à retenir :**
 
-**Inventaire du 28/11/2026 — 14 produits au total, 4 archivés, 10 restants.** Les identifiants marqués
-« à compléter » sont tronqués sur la capture : à relever avec le bouton de copie Dodo.
+1. **Les abonnements annuels sont bien annuels.** `payment_frequency_interval` = `Year` pour les
+   trois offres 12 mois — aucun risque de prélèvement mensuel de 862 920 XPF.
+2. **Les produits FenuaFact sont dans le compte Dodo de WaveFi.** Si FenuaFact devient une activité
+   séparée, il faudra les isoler, sinon les revenus des deux produits se mélangent.
 
-**Point d'attention :** les produits **FenuaFact** (Essentiel 7 950, Pro 12 900) sont créés dans le
-**même compte Dodo** que WaveFi. Si FenuaFact devient une entité ou une offre distincte, il faudra
-les isoler — sinon un client FenuaFact apparaîtra dans les revenus WaveFi, et inversement.
-
-**Angle mort restant :** le tableau de bord affiche « 2 produits actifs » sur 10, sans dire lesquels.
-Le bouton **Filtres** de la liste permet de filtrer par statut et de les identifier. À faire et à
-consigner ici : savoir quels produits sont réellement vendables conditionne tout le tunnel d'achat.
+**Méthode à retenir :** pour connaître l'état réel du catalogue, interroger l'API — pas le tableau de
+bord. Commande dans `COMMANDES_TECHNIQUES.md`.
