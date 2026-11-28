@@ -107,3 +107,21 @@ doit l'être au niveau de la base — vue restreinte ou privilège de colonne.
 
 **Règle :** un numéro publié dans un document légal doit être **réellement joignable**. Publier un
 numéro d'API est pire que ne rien publier : le client appelle, personne ne décroche.
+
+---
+
+## 7. Produits Dodo — état vérifié le 28/11/2026
+
+| Produit | Identifiant | Prix | Type | Remarque |
+|---|---|---|---|---|
+| WaveFi Starter | `pdt_0Nr6slWtU9ADTw47cvZhN` | 9 990 XPF | abonnement mensuel | |
+| WaveFi Pro | `pdt_0Nr6t27lv63qk6WvSBddY` | 26 900 XPF | abonnement mensuel | |
+| WaveFi Business | `pdt_0Nr6tGhdGGNYuaqx0lZO5` | 79 900 XPF | abonnement mensuel | |
+| Starter — 12 mois | `pdt_0NsX2RTJhtoNegWB40Liq` | 107 892 XPF | abonnement **1 an** | remise 10 % incluse |
+| Pro — 12 mois | `pdt_0NsX2psrlXtirqXBNi2CC` | 290 520 XPF | abonnement **1 an** | remise 10 % incluse |
+| **Business — 12 mois** | **`pdt_0NseKgpbrsyb0vQr8XKyn`** | **862 920 XPF** | **abonnement 1 an** | créé le 24/11 — **intervalle vérifié : 1 année**, taxes incluses |
+| Pack +1 000 invités | `pdt_0NsX5JzIGjhO3pETsGFX0` | 7 990 XPF | abonnement mensuel | option, pas un plan |
+
+**À retenir sur Business 12 mois :** la crainte d'un prélèvement mensuel de 862 920 XPF est écartée — le champ « Répéter le paiement tous les » est bien réglé sur **1 Année**. La taxe de 10 % affichée dans l'aperçu vient du **pays de référence de la prévisualisation** : un acheteur polynésien paie **0 %** (vérifié sur deux factures les 23/10 et 23/11).
+
+**Reste à confirmer :** le produit est-il **actif** ou en brouillon ? Le tableau de bord affichait « 2 produits actifs » sur 14 — à contrôler avant de le proposer.
