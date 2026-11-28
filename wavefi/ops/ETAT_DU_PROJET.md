@@ -142,3 +142,38 @@ Les 10 produits ci-dessus sont tous proposables à l'achat.
 
 **Méthode à retenir :** pour connaître l'état réel du catalogue, interroger l'API — pas le tableau de
 bord. Commande dans `COMMANDES_TECHNIQUES.md`.
+
+---
+
+## 8. Mapping des produits Dodo dans l'application — relevé du 28/11/2026
+
+> Source : `src/lib/billing.ts` du projet WaveFi Marketing Cloud. **11 identifiants** connus.
+
+| Identifiant | Plan | Durée |
+|---|---|---|
+| `pdt_0Nr6slWtU9ADTw47cvZhN` | Starter | mensuel |
+| `pdt_0Nr6t27lv63qk6WvSBddY` | Pro | mensuel |
+| `pdt_0Nr6tGhdGGNYuaqx0lZO5` | Business | mensuel |
+| `pdt_0NsX2RTJhtoNegWB40Liq` | Starter | **annuel, engagement 12 mois** |
+| `pdt_0NsX2psrlXtirqXBNi2CC` | Pro | **annuel, engagement 12 mois** |
+| `pdt_0NseKgpbrsyb0vQr8XKyn` | Business | **annuel, engagement 12 mois** |
+| `pdt_0NsX5JzIGjhO3pETsGFX0` | Pack +1 000 invités | option mensuelle |
+| `pdt_0Nr6tVcOw8pIBOcw9o84W` | ancien pack +10 000 | archivé, reconnu, non proposé |
+| `pdt_0NqLFkSuJbgNFhWt2m2T0` | ancien Starter | abonnés existants |
+| `pdt_0NqLFkVJu7X70MlLc8ddF` | ancien Pro | abonnés existants |
+| `pdt_0NqLFkXfhUQnpLCLVKcks` | ancien Business | abonnés existants |
+
+`PRODUCT_TO_PLAN` donne le plan, `PRODUITS_ANNUELS` la durée, et le webhook conserve l'identifiant dans
+`abonnements.dodo_product_id`.
+
+### Les deux failles fermées le 28/11/2026
+
+1. **Activation par étiquette.** Un produit inconnu pouvait activer un plan via `metadata.plan`
+   (`starter`, `pro`, `business`). Désormais : **activation par identifiant du catalogue uniquement**.
+2. **Produits étrangers.** Les produits **FenuaFact** (`pdt_0NsEqzCgYeffcqEO2uWgz`,
+   `pdt_0NsEraHrapqMl6mlvENVD`) et **Free** (`pdt_0Nr6sSH3UF18vsOrb9VXd`) n'étaient pas au
+   catalogue, mais suivaient le comportement « produit inconnu » — un abonné FenuaFact pouvait donc
+   activer un plan WaveFi. Désormais : **aucun changement d'abonnement**, une trace
+   `produit_dodo_inconnu` et une réponse `ok`.
+
+**Règle :** un identifiant inconnu n'agit jamais. Il se trace, et c'est tout.
