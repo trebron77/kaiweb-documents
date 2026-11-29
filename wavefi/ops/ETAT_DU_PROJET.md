@@ -110,6 +110,8 @@ numéro d'API est pire que ne rien publier : le client appelle, personne ne déc
 
 ---
 
+> **Facebook / Instagram / Messenger** : voir `facebook-instagram-etat.md`.
+
 ## 7. Produits Dodo — inventaire vérifié par l'API, 28/11/2026
 
 > Relevé par `GET https://live.dodopayments.com/products` le 28/11/2026 à 11 h 15 (Tahiti).

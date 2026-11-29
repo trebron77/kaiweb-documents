@@ -1,0 +1,94 @@
+# Page Facebook et compte Instagram WaveFi — état au 28 novembre 2026
+
+> Document de référence. À mettre à jour à chaque étape franchie.
+
+## 1. La Page Facebook
+
+| Élément | Valeur |
+|---|---|
+| Nom | **WaveFi** |
+| Nom d'utilisateur | **`wavefi`** *(pris le 28/11 — l'objectif à terme est `wavefi.pf`)* |
+| Adresse | `facebook.com/wavefi` |
+| **Page ID** | **`61597048710249`** |
+| Lien Messenger direct | **`https://m.me/wavefi`** *(ou `m.me/61597048710249`)* |
+| Bouton d'action | **« Envoyer un message »** → ouvre Messenger |
+| Site web (fiche) | `https://wavefi.tech` |
+| Téléphone | `+689 87 07 70 19` |
+| Adresse publique | 38 rue du Maréchal Foch, 98714 Papeete |
+| Créée le | 28 novembre 2026 |
+
+**Première publication** : le texte « Votre WiFi ne fait que connecter vos clients… », avec le visuel
+`wavefi-post-1080.png`. Le lien `wavefi.tech` et le lien `m.me/wavefi` sont en **premier commentaire
+épinglé** — jamais dans le corps du post, pour ne pas réduire la portée.
+
+## 2. Le compte Instagram
+
+| Élément | Valeur |
+|---|---|
+| Nom affiché | **WaveFi** |
+| Nom de profil | **`wavefi.tech`** |
+| Adresse | `instagram.com/wavefi.tech` |
+| Type | **Professionnel → Entreprise** |
+| Catégorie | **Entreprise informatique** |
+| Lié à la Page | **oui**, via le portefeuille business WaveFi |
+| Accès aux messages depuis la messagerie de la Page | **activé** |
+
+## 3. L'application Meta
+
+| Élément | Valeur |
+|---|---|
+| Application | **Wavefi** — `1799972834584063` |
+| Portefeuille business | `1817199402744833` |
+| Cas d'utilisation | WhatsApp *(déjà en production)* · **Messenger** · **Instagram** *(ajoutés le 28/11 à 14h20)* |
+
+### Permissions au 28/11
+
+| Permission | Statut | Usage |
+|---|---|---|
+| `pages_messaging` | ✅ **accès de test accordé** | recevoir et envoyer sur Messenger |
+| `pages_manage_metadata` | ✅ accordée | abonner le webhook de la Page |
+| `pages_show_list` | ✅ accordée | lister les Pages |
+| `business_management` | ✅ en test | |
+| `instagram_manage_messages` | ⏳ **non ajoutée** | messages Instagram — à ajouter après le test Messenger |
+
+**Important :** ne pas cliquer sur « Ajouter » sur les autres permissions. Chaque ajout lance une
+**revue d'application**, donc la vérification d'entreprise — bloquée tant que la société n'est pas
+immatriculée.
+
+**Le test est possible sans revue.** Meta l'écrit noir sur blanc dans la configuration Messenger :
+*« vous pourrez envoyer des messages à toute personne ayant un rôle d'admin, de développeur ou de
+testeur sur votre application »*. Le test se fait donc avec Norbert comme destinataire.
+
+## 4. Visuels créés
+
+| Fichier | Usage | Emplacement |
+|---|---|---|
+| `wavefi-profil-400.png` | photo de profil Facebook | `05_Marketing_et_Communication/4_Banniere_et_Logo/` |
+| `wavefi-profil-320.png` | photo de profil Instagram | idem |
+| `wavefi-couverture-1640x856.png` | couverture Facebook | idem |
+| `wavefi-post-1080.png` | premier post FB et Instagram | idem |
+
+Tous fabriqués à partir de `wavefi.logo.jpg` : icône extraite et colorée en blanc, dégradé
+`#005A8C → #00B4D8`, fond sombre comme le site.
+
+## 5. Ce qui reste à faire
+
+| Étape | État |
+|---|---|
+| Secret `MESSENGER_VERIFY_TOKEN` dans l'application | en cours |
+| Route `/api/public/messenger/webhook` (GET + POST) | à créer par Lovable |
+| Déclarer l'URL de rappel dans Meta | après la route |
+| Associer la Page à l'application → **jeton d'accès de Page** | à faire |
+| Test : message envoyé à la Page depuis le compte de Norbert | à faire |
+| Ajouter `instagram_manage_messages` | après le test Messenger |
+| **Ouverture aux clients** | après l'immatriculation + revue d'application |
+
+## 6. Les pièges rencontrés
+
+| Piège | La vérité |
+|---|---|
+| « Le post n'a pas de bouton Envoyer un message » | normal : Meta n'en met pas sur les publications organiques. Le bouton vit dans l'en-tête de la Page et via `m.me` |
+| « Il faut créer un compte Messenger » | **faux** : Messenger est inclus dans la Page |
+| Nom d'utilisateur pris sur le profil **personnel** | un nom d'utilisateur est **unique sur tout Facebook** — le prendre pour soi prive la Page |
+| Lier un compte Instagram personnel | il serait converti en professionnel et **deviendrait public** : toujours créer un compte dédié |
+| Clic sur « Ajouter » sur une permission | déclenche une revue d'application → mur de vérification d'entreprise |
