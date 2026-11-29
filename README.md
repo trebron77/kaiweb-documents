@@ -1,18 +1,48 @@
 # KaiWeb — documents
 
-Dépôt privé des documents de **KaiWeb Marketing** (SASU en constitution).
+Dépôt privé des **documents** de KaiWeb Marketing (SASU en constitution, Papeete).
+Il ne contient **aucun code applicatif** — celui-ci vit dans trois dépôts séparés (voir plus bas).
+
+## Carte du dépôt
 
 | Dossier | Contenu |
-| --- | --- |
-| `wavefi/` | Projet WaveFi — produit, commercial, finance, marketing, ops |
-| `fenuafact/` | Projet FenuaFact — produit, ops, pages légales |
+|---|---|
+| `wavefi/` | Projet **WaveFi** — administratif, produit, commercial, finance, marketing, ops |
+| `fenuafact/` | Projet **FenuaFact** — produit, ops, pages légales |
 
-## Liens utiles
+### Les quatre points d'entrée utiles
 
-- Société : statuts et dossier avocat → `wavefi/01_Administratif_et_Juridique/`
-- Immatriculation CCISM → `wavefi/01_Administratif_et_Juridique/5_CDFE_JOPF/CHECKLIST_CCISM.md`
-- Actifs et propriété intellectuelle → `wavefi/01_Administratif_et_Juridique/2_Avocat/ACTIFS_ET_PROPRIETE.md`
-- État technique FenuaFact → `fenuafact/ops/ETAT_TECHNIQUE.md`
+| Besoin | Fichier |
+|---|---|
+| Où en est le projet WaveFi | `wavefi/ops/ETAT_DU_PROJET.md` |
+| Où en sont Facebook, Instagram, Messenger | `wavefi/ops/facebook-instagram-etat.md` |
+| Où en est WhatsApp (webhook, tarifs Meta) | `wavefi/ops/meta-whatsapp-etat.md` |
+| Quelles commandes, et comment les lancer | `wavefi/ops/COMMANDES_TECHNIQUES.md` |
+| Versions des documents légaux | `wavefi/01_Administratif_et_Juridique/7_Documents_Legaux_SaaS/JOURNAL_VERSIONS_LEGALES.md` |
+| État technique FenuaFact | `fenuafact/ops/ETAT_TECHNIQUE.md` |
+
+## Les autres dépôts
+
+| Dépôt | Rôle |
+|---|---|
+| `trebron77/kaiweb-documents` | **ce dépôt** — les documents |
+| `trebron77/wavefi-marketing-cloud` | code de l'application WaveFi |
+| *(vitrine)* | code du site `wavefi.tech` |
+| *(FenuaFact)* | code de l'application FenuaFact |
+
+**Trois rôles, trois dépôts.** Les documents ne vont pas dans le code, le code ne va pas dans les
+documents.
+
+## Règles
+
+1. **Aucun secret dans ce dépôt.** Pas de clé API, pas d'URL de webhook, pas de mot de passe. Les
+   `.env` réels sont ignorés par Git ; seuls les `.env.example` sont versionnés.
+2. **Un seul dossier `fenuafact` fait foi** — celui qui est **dans** ce dépôt. Il existe une copie
+   obsolète à côté (`projets-clients/fenuafact`) : ne rien y modifier, les changements n'arriveraient
+   jamais ici.
+3. **Documents légaux : on modifie dans `A_CGU_CGV_Clients_Finaux/`, jamais dans
+   `C_Versions_HTML_Site_Web/`** — voir le `LISEZ-MOI.md` de ce dossier.
+4. **Pièces d'identité et procurations : jamais versionnées** (voir `.gitignore`).
 
 ## Synchronisation
 

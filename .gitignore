@@ -10,6 +10,10 @@ __pycache__/
 Thumbs.db
 desktop.ini
 
+# secrets : jamais versionnés, sauf les modèles
+*.env
+!*.env.example
+
 # sauvegardes temporaires
 *.tmp
 *.bak
