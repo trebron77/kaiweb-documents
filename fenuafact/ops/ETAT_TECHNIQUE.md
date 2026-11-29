@@ -283,3 +283,24 @@ Décision du 2026-11-17 : **identification par le numéro WhatsApp de l'artisan*
 - **Sauvegarde** : `main.py.bak.20261117-015113`.
 - **Vérification** : webhook 200 avec le bon token, 403 avec un faux ; port 8001 en écoute.
 - **Leçon** : aucun healthcheck, aucune alerte — d'où la priorité 8 ci-dessus.
+
+---
+
+## Réseaux sociaux — à créer
+
+**Demande de Norbert, 28 novembre 2026.** FenuaFact n'a **aucune présence sociale**. À faire :
+
+| Élément | Prévu |
+|---|---|
+| Page Facebook | **FenuaFact** — catégorie *Entreprise de logiciels* |
+| Compte Instagram | `fenuafact` (ou `fenuafact.pf`) — profil **professionnel**, catégorie *Entreprise informatique* |
+| Rattachement | Instagram lié à la Page, comme pour WaveFi |
+
+**Ce qu'on réutilisera de WaveFi** (tout est documenté dans `wavefi/ops/facebook-instagram-etat.md`) :
+la procédure de création, les formats de visuels, les pièges (nom d'utilisateur unique, compte
+Instagram personnel converti en public), et la méthode de branchement Messenger.
+
+**Ce qui devra être fait spécifiquement :** les visuels FenuaFact (profil, couverture, premier post),
+et un jeu de textes propre au produit — FenuaFact s'adresse aux artisans, pas aux commerces.
+
+**Ne pas réutiliser** les visuels WaveFi : deux marques, deux identités visuelles.

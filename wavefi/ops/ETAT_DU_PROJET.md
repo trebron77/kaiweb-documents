@@ -185,3 +185,25 @@ bord. Commande dans `COMMANDES_TECHNIQUES.md`.
 **Produits FenuaFact — décision du 28/11/2026 :** ils restent dans le compte Dodo de KaiWeb Marketing.
 La trace `produit_dodo_inconnu` qu'ils déclenchent côté WaveFi est donc **normale et attendue** : c'est
 un journal, pas une alerte. Aucun isolement de compte n'est prévu.
+
+---
+
+## 9. Dépôts Git — état au 28 novembre 2026
+
+| Dépôt | Contenu | Statut |
+|---|---|---|
+| `trebron77/kaiweb-documents` | **documents** de KaiWeb Marketing — WaveFi **et** FenuaFact | ce dépôt-ci |
+| `trebron77/wavefi-marketing-cloud` | **code de l'application** WaveFi | ✅ connecté, synchronisé |
+| *(vitrine)* | **code du site** `wavefi.tech` | ✅ connecté le 28/11 |
+| *(FenuaFact)* | **code FenuaFact** | ✅ déjà connecté |
+
+**Règle : trois rôles, trois dépôts.** Les documents ne vont pas dans le code, le code ne va pas dans
+les documents. Un dépôt de documents où l'on pousse une application devient illisible.
+
+**Ce que GitHub apporte :** historique complet, retour arrière, copie hors de Lovable, et plus tard
+des tests automatiques à chaque modification.
+
+**Anomalie constatée le 28/11 :** il existe **deux dossiers `fenuafact`** —
+`/root/workspace/projets-clients/fenuafact` (hors dépôt, obsolète) et
+`/root/workspace/projets-clients/wavefi/fenuafact` (**celui du dépôt, à utiliser**).
+Ne pas éditer celui de l'extérieur : les modifications n'arriveraient jamais sur GitHub.
