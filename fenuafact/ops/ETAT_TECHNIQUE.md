@@ -304,3 +304,14 @@ Instagram personnel converti en public), et la méthode de branchement Messenger
 et un jeu de textes propre au produit — FenuaFact s'adresse aux artisans, pas aux commerces.
 
 **Ne pas réutiliser** les visuels WaveFi : deux marques, deux identités visuelles.
+
+## Alertes Discord — hors service (constaté le 28/11/2026)
+
+Le webhook enregistré dans `ops/discord.env` **n'existe plus** : Discord répond **403** à son appel.
+Les alertes FenuaFact échoueraient donc silencieusement si elles étaient encore utilisées.
+
+**Aucun impact aujourd'hui** : FenuaFact n'a ni utilisateur ni alerte à envoyer.
+
+**À faire** le jour où les alertes deviennent utiles : créer un webhook neuf sur le serveur Discord de
+KaiWeb, l'écrire dans `ops/discord.env` (fichier **non versionné** depuis le 28/11), et vérifier qu'il
+répond. Ne pas réutiliser l'ancienne URL.
