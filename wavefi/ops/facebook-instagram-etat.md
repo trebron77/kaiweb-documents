@@ -9,7 +9,7 @@
 | Nom | **WaveFi** |
 | Nom d'utilisateur | **`wavefi`** *(pris le 28/11 — l'objectif à terme est `wavefi.pf`)* |
 | Adresse | `facebook.com/wavefi` |
-| **Page ID** | **`61597048710249`** |
+| **Page ID** | **`61597048710249`** *(profil)* · **`1520313764492506`** *(ID Page côté API — c'est celui que le webhook renvoie)* |
 | Lien Messenger direct | **`https://m.me/wavefi`** *(ou `m.me/61597048710249`)* |
 | Bouton d'action | **« Envoyer un message »** → ouvre Messenger |
 | Site web (fiche) | `https://wavefi.tech` |
@@ -75,13 +75,31 @@ Tous fabriqués à partir de `wavefi.logo.jpg` : icône extraite et colorée en 
 
 | Étape | État |
 |---|---|
-| Secret `MESSENGER_VERIFY_TOKEN` dans l'application | en cours |
-| Route `/api/public/messenger/webhook` (GET + POST) | à créer par Lovable |
-| Déclarer l'URL de rappel dans Meta | après la route |
-| Associer la Page à l'application → **jeton d'accès de Page** | à faire |
-| Test : message envoyé à la Page depuis le compte de Norbert | à faire |
-| Ajouter `instagram_manage_messages` | après le test Messenger |
+| Secret `MESSENGER_VERIFY_TOKEN` | ✅ créé — **lettres et chiffres uniquement** |
+| Route `/api/public/messenger/webhook` (GET + POST) | ✅ `https://app.wavefi.tech/api/public/messenger/webhook` |
+| URL de rappel déclarée dans Meta | ✅ vérifiée le 28/11 |
+| Page associée à l'application | ✅ WaveFi `1520313764492506` |
+| **Abonnement de la Page aux événements** | ✅ `messages`, `messaging_postbacks`, `message_reactions`, `message_deliveries`, `message_reads`, `message_edits` |
+| **Test de réception** | ✅ **réussi le 28/11 à 16h59** — message « Bonjour », expéditeur `28482186448122719` (PSID), stocké dans `messenger_webhook_events` |
+| Envoi d'une réponse (jeton de Page + route) | à faire |
+| Ajouter `instagram_manage_messages` | après l'envoi |
 | **Ouverture aux clients** | après l'immatriculation + revue d'application |
+
+### La leçon, écrite une fois pour toutes
+
+**Déclarer l'URL du webhook ne suffit pas.** Il faut ensuite **abonner la Page aux événements**.
+L'URL reçoit ; l'abonnement délivre. C'est la panne qui a coûté huit heures sur WhatsApp le 27/11 —
+et une heure sur Messenger le 28/11, parce qu'on l'a vérifiée avant de tester.
+
+### Identifiants utiles
+
+| Élément | Valeur |
+|---|---|
+| **PSID de Norbert** (identifiant d'expéditeur, propre à la Page) | `28482186448122719` |
+| **Destinataire** (la Page, côté API) | `1520313764492506` |
+
+Un PSID n'est **pas** un identifiant Facebook : c'est un identifiant scopé à la Page. Le même
+utilisateur a un PSID différent sur une autre Page — à ne jamais confondre avec un numéro de téléphone.
 
 ## 6. Les pièges rencontrés
 
