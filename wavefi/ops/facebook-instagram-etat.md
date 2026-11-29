@@ -86,7 +86,26 @@ Tous fabriqués à partir de `wavefi.logo.jpg` : icône extraite et colorée en 
 | **Envoi d'une réponse** | ✅ **validé le 28/11 à 17h21** — message reçu sur Messenger, au nom de la Page |
 | Accusés de réception | ✅ `delivered` et `read` suivent le message sortant : **envoyé → livré → lu** |
 | Page `/messages` | ✅ `https://app.wavefi.tech/messages` |
-| Menu guidé (3 boutons) | à construire |
+| **Menu guidé (3 boutons)** | ✅ **validé le 28/11 à 22h10** — boutons « Voir les tarifs », « Demander une démo », « Parler à quelqu'un » |
+| Compréhension du **texte tapé** | ✅ « prix », « je veux parler à quelqu'un » → bonnes réponses |
+| Retour du menu | ✅ après 24 h, ou sur « menu », « bonjour », « aide » |
+| **Notification e-mail** sur demande humaine | ✅ reçue sur `contact@wavefi.tech` |
+
+### Le test de bout en bout, 28 novembre 2026 — depuis Nouméa
+
+Une utilisatrice **qui n'avait jamais écrit à la Page**, en Nouvelle-Calédonie, a fait le parcours complet :
+
+| Étape | Résultat |
+|---|---|
+| « Bonjour » | menu reçu avec **trois boutons réels** |
+| Clic « Demander une démo » | message de démo + lien |
+| Clic « Parler à quelqu'un » | message de mise en relation |
+| **E-mail de notification** | ✅ reçu par Norbert |
+| Message vocal | affiché **[message vocal]** après correctif |
+
+**Défaut restant à corriger :** dans le message de démo, l'URL est coupée en deux par un retour à
+la ligne (`https://` / `wavefi.tech#contact`). Un lien cassé annule le bénéfice du bouton — à corriger
+pour que chaque URL reste sur une seule ligne.
 | Ajouter `instagram_manage_messages` | après l'envoi |
 | **Ouverture aux clients** | après l'immatriculation + revue d'application |
 
