@@ -86,7 +86,7 @@ Tous fabriqués à partir de `wavefi.logo.jpg` : icône extraite et colorée en 
 | **Envoi d'une réponse** | ✅ **validé le 28/11 à 17h21** — message reçu sur Messenger, au nom de la Page |
 | Accusés de réception | ✅ `delivered` et `read` suivent le message sortant : **envoyé → livré → lu** |
 | Page `/messages` | ✅ `https://app.wavefi.tech/messages` |
-| **Menu guidé (3 boutons)** | ✅ **validé le 28/11 à 22h10** — boutons « Voir les tarifs », « Demander une démo », « Parler à quelqu'un » |
+| **Maeva — l'assistante WaveFi** (menu guidé, 3 boutons) | ✅ **validé le 28/11 à 22h10** — boutons « Voir les tarifs », « Demander une démo », « Parler à quelqu'un » |
 | Compréhension du **texte tapé** | ✅ « prix », « je veux parler à quelqu'un » → bonnes réponses |
 | Retour du menu | ✅ après 24 h, ou sur « menu », « bonjour », « aide » |
 | **Notification e-mail** sur demande humaine | ✅ reçue sur `contact@wavefi.tech` |
@@ -148,3 +148,21 @@ utilisateur a un PSID différent sur une autre Page — à ne jamais confondre a
 **Leçon du 28/11 :** les champs d'abonnement `message_deliveries` et `message_reads` produisent des
 événements **sans texte**. Il faut les filtrer à l'affichage, sinon la conversation se remplit de
 « Message sans texte ». Ils n'en restent pas moins utiles : ce sont eux qui donnent le statut de lecture.
+
+## 8. Maeva — l'assistante du menu Messenger
+
+> Décision du 28 novembre 2026 : le mot « concierge » est abandonné au profit d'un **prénom**.
+> « Assistant » était trop impersonnel ; un prénom polynésien ancre le produit dans le territoire
+> et rend le service mémorable. **Maeva** signifie « bienvenue » en tahitien.
+
+**Message d'accueil exact :**
+
+```text
+Iaorana 👋 Moi c'est Maeva, l'assistante de WaveFi.
+Je réponds automatiquement. Que puis-je faire pour vous ?
+```
+
+La mention « Je réponds automatiquement » n'est pas décorative : Meta impose d'annoncer une
+automatisation, et un prénom seul pourrait laisser croire à une personne réelle.
+
+**À vérifier de son côté :** qu'aucun acteur local n'utilise déjà « Maeva » pour un service numérique.
