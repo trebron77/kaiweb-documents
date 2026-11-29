@@ -81,7 +81,12 @@ Tous fabriqués à partir de `wavefi.logo.jpg` : icône extraite et colorée en 
 | Page associée à l'application | ✅ WaveFi `1520313764492506` |
 | **Abonnement de la Page aux événements** | ✅ `messages`, `messaging_postbacks`, `message_reactions`, `message_deliveries`, `message_reads`, `message_edits` |
 | **Test de réception** | ✅ **réussi le 28/11 à 16h59** — message « Bonjour », expéditeur `28482186448122719` (PSID), stocké dans `messenger_webhook_events` |
-| Envoi d'une réponse (jeton de Page + route) | à faire |
+| Jeton de Page | ✅ généré, stocké dans `MESSENGER_PAGE_TOKEN` |
+| Route d'envoi `POST /api/messenger/reply` | ✅ protégée par session (401 sans) |
+| **Envoi d'une réponse** | ✅ **validé le 28/11 à 17h21** — message reçu sur Messenger, au nom de la Page |
+| Accusés de réception | ✅ `delivered` et `read` suivent le message sortant : **envoyé → livré → lu** |
+| Page `/messages` | ✅ `https://app.wavefi.tech/messages` |
+| Menu guidé (3 boutons) | à construire |
 | Ajouter `instagram_manage_messages` | après l'envoi |
 | **Ouverture aux clients** | après l'immatriculation + revue d'application |
 
@@ -110,3 +115,17 @@ utilisateur a un PSID différent sur une autre Page — à ne jamais confondre a
 | Nom d'utilisateur pris sur le profil **personnel** | un nom d'utilisateur est **unique sur tout Facebook** — le prendre pour soi prive la Page |
 | Lier un compte Instagram personnel | il serait converti en professionnel et **deviendrait public** : toujours créer un compte dédié |
 | Clic sur « Ajouter » sur une permission | déclenche une revue d'application → mur de vérification d'entreprise |
+
+## 7. La page Messages de l'application
+
+| Élément | Détail |
+|---|---|
+| URL | `https://app.wavefi.tech/messages` |
+| Route d'envoi | `POST /api/messenger/reply` — **401 sans session** |
+| Table sortante | `messenger_messages` : `psid`, `texte`, `fb_message_id`, `statut`, `erreur` |
+| Filtrage | seuls les vrais textes font une bulle. `delivery`, `read`, `reaction` et `edit` mettent à jour un statut ou s'affichent en mention |
+| Accusés | `envoye` → `livre` → `lu` |
+
+**Leçon du 28/11 :** les champs d'abonnement `message_deliveries` et `message_reads` produisent des
+événements **sans texte**. Il faut les filtrer à l'affichage, sinon la conversation se remplit de
+« Message sans texte ». Ils n'en restent pas moins utiles : ce sont eux qui donnent le statut de lecture.
