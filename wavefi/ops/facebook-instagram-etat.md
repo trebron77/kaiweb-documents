@@ -166,3 +166,39 @@ La mention « Je réponds automatiquement » n'est pas décorative : Meta impose
 automatisation, et un prénom seul pourrait laisser croire à une personne réelle.
 
 **À vérifier de son côté :** qu'aucun acteur local n'utilise déjà « Maeva » pour un service numérique.
+
+---
+
+## 9. Borne UniFi U6-LR — installation du 29/11/2026
+
+| Étape | Résultat |
+|---|---|
+| Alimentation par l'injecteur PoE | ✅ LED fixe |
+| Contrôleur `https://31.220.21.53:8443` | ✅ joignable (port 8443 et 8080 ouverts) |
+| Adoption | ✅ le 29/11 à 11h50, après un `set-inform` envoyé **deux fois** en SSH |
+| Firmware | 6.5.64 |
+| **Pays du contrôleur** | ✅ **French Polynesia** — indispensable, sinon canaux radio illégaux |
+| SSID créé | `WaveFi-Test` |
+
+### Le piège qui a coûté deux heures : McAfee VPN bloque le partage de connexion
+
+Pour donner internet à la borne depuis un PC, on partage la connexion Wi-Fi vers l'adaptateur USB-Ethernet
+(ICS de Windows). **Tant que McAfee VPN est actif**, l'adaptateur Ethernet n'apparaît **jamais** dans la
+liste « Connexion réseau domestique » — et Windows affiche pourtant un état incohérent (« partage activé
+sur Ethernet 2 » alors que la case est décochée).
+
+**Solution :** désactiver McAfee VPN (`ncpa.cpl` → clic droit → Désactiver). L'adaptateur réapparaît et
+le partage s'applique immédiatement (Ethernet 2 passe à `192.168.137.1`).
+
+### Le montage de test, quand on n'a pas de routeur
+
+```
+Téléphone (point d'accès Wi-Fi)
+   → PC portable (Wi-Fi)  — partage ICS
+   → adaptateur USB→RJ45
+   → injecteur PoE (port LAN)
+   → injecteur PoE (port POE) → borne
+```
+
+**Limite :** le téléphone ne peut pas être à la fois la source d'internet et le client du WiFi. Pour tester
+le portail, il faut un second appareil, ou un adaptateur USB-C→Ethernet sur le téléphone.
