@@ -3,10 +3,34 @@
 > Rédigé le 29 novembre 2026, à partir de l'expérience WaveFi
 > (`wavefi/ops/facebook-instagram-etat.md`). À mettre à jour à chaque étape.
 
-## État
+## État au 30 novembre 2026
 
-**Rien n'est encore créé.** Ce document décrit ce qu'il faut faire et, surtout,
-ce qu'il ne faut pas refaire.
+| Élément | Valeur |
+| --- | --- |
+| Page Facebook | **créée** — `FenuaFact` |
+| **Page ID** | **`61596824202572`** |
+| Adresse actuelle | `facebook.com/profile.php?id=61596824202572` |
+| Nom d'utilisateur | ⏳ **non réservé** — à faire (objectif : `fenuafact`) |
+| Catégorie | Entreprise de logiciels |
+| Bouton d'action | **Nous contacter** → lien URL `https://fenuafact.com/wa` |
+| Couverture / profil | visuels FenuaFact |
+| Premier post | publié, lien en **premier commentaire épinglé** |
+| Compte Instagram | ⏳ à créer |
+
+**Le lien `/wa` fonctionne** (vérifié le 30/11) : il redirige vers
+`api.whatsapp.com/send/?phone=68987045105&text=Bonjour%2C+je+voudrais+un+devis`.
+La page WhatsApp s'affiche avec le profil FenuaFact et le message pré-rempli.
+
+> Le bouton « Visiter le site Web » n'existe pas dans l'interface actuelle de
+> Facebook. On a donc utilisé « Nous contacter » → option **lien URL** (et non
+> formulaire), ce qui donne un clic direct vers WhatsApp.
+
+## Ce qu'il reste
+
+1. Réserver le **nom d'utilisateur** de la Page (`fenuafact`, sinon `fenuafact.pf`)
+2. Créer le **compte Instagram** professionnel et le relier à la Page
+3. Épingler le commentaire contenant le lien
+4. Reporter les identifiants réels dans ce document
 
 ## Ce qu'on crée
 
