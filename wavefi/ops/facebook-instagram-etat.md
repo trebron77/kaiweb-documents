@@ -202,3 +202,36 @@ Téléphone (point d'accès Wi-Fi)
 
 **Limite :** le téléphone ne peut pas être à la fois la source d'internet et le client du WiFi. Pour tester
 le portail, il faut un second appareil, ou un adaptateur USB-C→Ethernet sur le téléphone.
+
+---
+
+## 10. Portail captif — chaîne validée le 29/11/2026 à 16h20
+
+| Étape | Résultat |
+|---|---|
+| Connexion au SSID `WaveFi-Test` | ✅ |
+| Redirection automatique vers le portail | ✅ |
+| Portail en français (« Ia ora na, Bienvenue ») | ✅ |
+| Clic « Se connecter » → accès internet | ✅ |
+
+**Configuration du portail (UniFi Network 10.0.162) :** `Settings → WiFi → WaveFi-Test → WiFi Optimization = Hotspot`, puis le portail se règle dans **`Clients → Hotspot`** (la version 10 l'a déplacé là ; la recherche des Paramètres ne le trouve pas).
+
+### Trois pièges rencontrés
+
+| Piège | Ce qu'il faut retenir |
+|---|---|
+| **Champ « External Portal Server »** | n'accepte qu'une **adresse IPv4**, même avec la case *Domain* cochée. Un nom de domaine est refusé. Défaut de la version 10.0.162 |
+| **Case « Domain » + redirection HTTPS** | fait présenter à la borne un certificat qu'elle n'a pas → **erreur de certificat**, et UniFi laisse passer sans portail. À laisser **décochée** tant que le portail n'est pas hébergé sur une IP à nous |
+| **Autorisation mémorisée** | un appareil autorisé ne revoit pas le portail pendant 6 h. Pour refaire un test : `Clients → [appareil] → Remove` |
+
+### Ce qui manque pour en faire un produit
+
+Le portail actuel est **click-through** : il ne collecte **rien**. Aucun e-mail, aucun consentement — donc aucune campagne possible derrière. Le vrai portail WaveFi doit :
+1. s'afficher aux couleurs de l'établissement ;
+2. demander l'e-mail et le téléphone ;
+3. recueillir le consentement **par canal** ;
+4. puis seulement laisser passer l'invité.
+
+**Deux chemins pour l'héberger :**
+- **sur le VPS** (une IP à nous → le champ IPv4 d'UniFi l'accepterait) ;
+- **sur l'application** (`app.wavefi.tech`, avec un certificat valide) → mais il faut alors résoudre le blocage du champ IPv4.
