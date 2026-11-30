@@ -3,11 +3,15 @@
 **Objet :** ouverture d'un compte professionnel pour **KaiWeb Marketing, SASU en formation**, Papeete.
 **Question posée aux trois :** la même, mot pour mot, pour que les réponses soient comparables.
 
-| Banque | Contact | Envoi | Réponse | Statut |
-|---|---|---|---|---|
-| Banque de Polynésie | agence Papeete | 26/11 | — | en attente |
-| Banque de Tahiti | Mme DUPONT Reva → `agencetaravao@bt.pf` | 30/11 | — | en attente |
-| Socredo | — | — | — | **à contacter** |
+| Banque | Contact | 1ᵉʳ envoi | Relance | Réponse | Statut |
+|---|---|---|---|---|---|
+| Banque de Polynésie | `espace.pro8@sg-bdp.pf` | 26/11 | **30/11 08h00 — + les 9 documents** | — | en attente |
+| Banque de Tahiti | `rdupont@bt.pf` → `agencetaravao@bt.pf` | 26/11 | **30/11 08h00** (1ʳᵉ) | — | en attente |
+| Socredo | `pro@socredo.pf` (agence Taravao visitée le 24/11) | 26/11 | **30/11 08h00** (1ʳᵉ) | — | en attente |
+
+**Les trois relances sont parties le 30/11 à 08h00.** Celle destinée à la Banque de Polynésie emportait
+**les 9 documents du dossier** — c'est la seule qui contient un dossier complet, les deux autres n'ayant
+pour l'instant reçu qu'une demande de renseignements.
 
 > Délai usuel annoncé : **trois jours ouvrés**. Relance à partir du 3 décembre.
 
