@@ -207,3 +207,15 @@ des tests automatiques à chaque modification.
 `/root/workspace/projets-clients/fenuafact` (hors dépôt, obsolète) et
 `/root/workspace/projets-clients/wavefi/fenuafact` (**celui du dépôt, à utiliser**).
 Ne pas éditer celui de l'extérieur : les modifications n'arriveraient jamais sur GitHub.
+
+---
+
+## 10. Points à corriger quand les abonnements deviendront réels
+
+| Sujet | Ce qui est fait | Ce qui manque |
+|---|---|---|
+| **Date de renouvellement** | l'application avance la date d'un mois (ou 12) quand elle est dépassée | **elle ne lit pas l'état réel de Dodo.** Si un prélèvement échoue, la date avance quand même et l'abonnement reste « Actif » → un client en impayé garde son accès |
+| **Statut d'abonnement** | affiché depuis la base locale | doit venir des **webhooks Dodo** (`subscription.active`, `renewed`, `failed`, `cancelled`) |
+| **Quotas de messages** | comptés localement, tests exclus | à confronter aux `pricing_analytics` de Meta |
+
+**Règle :** un statut d'abonnement ne se **calcule** pas, il se **lit** chez celui qui encaisse. Tant qu'il n'y a pas de client, la correction d'affichage suffit ; au premier abonné, elle doit être remplacée.
