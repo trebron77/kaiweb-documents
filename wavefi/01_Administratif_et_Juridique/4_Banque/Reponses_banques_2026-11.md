@@ -6,7 +6,7 @@
 | Banque | Contact | 1ᵉʳ envoi | Relance | Réponse | Statut |
 |---|---|---|---|---|---|
 | Banque de Polynésie | `espace.pro8@sg-bdp.pf` | 26/11 | **30/11 08h00 — + les 9 documents** | — | en attente |
-| Banque de Tahiti | `rdupont@bt.pf` → `agencetaravao@bt.pf` | 26/11 | **30/11 08h00** (1ʳᵉ) | — | en attente |
+| Banque de Tahiti | `rdupont@bt.pf` → `agencetaravao@bt.pf` | 26/11 | **30/11 08h00** (1ʳᵉ) | ✅ **30/11 16h20** — dossier accepté sous condition d'un compte perso | 🟢 dossier ouvert |
 | Socredo | `pro@socredo.pf` (agence Taravao visitée le 24/11) | 26/11 | **30/11 08h00** (1ʳᵉ) | — | en attente |
 
 **Les trois relances sont parties le 30/11 à 08h00.** Celle destinée à la Banque de Polynésie emportait
