@@ -15,7 +15,11 @@
 | Bouton d'action | **Nous contacter** → lien URL `https://fenuafact.com/wa` |
 | Couverture / profil | visuels FenuaFact |
 | Premier post | publié, lien en **premier commentaire épinglé** |
-| Compte Instagram | ⏳ à créer |
+| Compte Instagram | ✅ **`instagram.com/fenuafact`** — créé le 30/11 |
+| Type Instagram | Professionnel · Entreprise · catégorie « Entreprise de logiciels » |
+| Lien en bio | ✅ `https://fenuafact.com/wa` — titre « Essayer FenuaFact » |
+| Lien avec la Page | ✅ fait avant la configuration du profil |
+| Premier post Instagram | ✅ publié (même visuel que Facebook) |
 
 **Le lien `/wa` fonctionne** (vérifié le 30/11) : il redirige vers
 `api.whatsapp.com/send/?phone=68987045105&text=Bonjour%2C+je+voudrais+un+devis`.
@@ -27,9 +31,11 @@ La page WhatsApp s'affiche avec le profil FenuaFact et le message pré-rempli.
 
 ## Ce qu'il reste
 
-1. Créer le **compte Instagram** professionnel et le relier à la Page
-2. Épingler le commentaire contenant le lien
-3. Publier le premier contenu Instagram
+1. Épingler le commentaire contenant le lien — *si ce n'est pas déjà fait*
+2. Publier les prochains contenus (voir plus bas)
+
+**Les deux réseaux sont en ligne au 30 novembre 2026.**
+`facebook.com/fenuafact` · `instagram.com/fenuafact`
 
 > Le nom de profil `fenuafact` a été réservé le 30/11. Attention : Facebook limite
 > le nombre de changements de nom de profil — ne plus y toucher sans raison.
