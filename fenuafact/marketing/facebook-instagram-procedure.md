@@ -9,8 +9,8 @@
 | --- | --- |
 | Page Facebook | **créée** — `FenuaFact` |
 | **Page ID** | **`61596824202572`** |
-| Adresse actuelle | `facebook.com/profile.php?id=61596824202572` |
-| Nom d'utilisateur | ⏳ **non réservé** — à faire (objectif : `fenuafact`) |
+| Adresse | **`facebook.com/fenuafact`** — nom de profil réservé le 30/11 |
+| Nom de profil (username) | ✅ **`fenuafact`** — réservé le 30 novembre 2026 |
 | Catégorie | Entreprise de logiciels |
 | Bouton d'action | **Nous contacter** → lien URL `https://fenuafact.com/wa` |
 | Couverture / profil | visuels FenuaFact |
@@ -27,10 +27,12 @@ La page WhatsApp s'affiche avec le profil FenuaFact et le message pré-rempli.
 
 ## Ce qu'il reste
 
-1. Réserver le **nom d'utilisateur** de la Page (`fenuafact`, sinon `fenuafact.pf`)
-2. Créer le **compte Instagram** professionnel et le relier à la Page
-3. Épingler le commentaire contenant le lien
-4. Reporter les identifiants réels dans ce document
+1. Créer le **compte Instagram** professionnel et le relier à la Page
+2. Épingler le commentaire contenant le lien
+3. Publier le premier contenu Instagram
+
+> Le nom de profil `fenuafact` a été réservé le 30/11. Attention : Facebook limite
+> le nombre de changements de nom de profil — ne plus y toucher sans raison.
 
 ## Ce qu'on crée
 
