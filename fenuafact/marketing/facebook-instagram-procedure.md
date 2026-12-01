@@ -113,7 +113,7 @@ Essaie : +689 87 04 51 05
 - Catégorie : *Entreprise de logiciels*
 - Site : `https://fenuafact.com`
 - Téléphone : `+689 87 04 51 05`
-- Adresse : 38 rue du Maréchal Foch, 98713 Papeete
+- Adresse : 38 rue du Maréchal Foch, 98714 Papeete
 - Photo de profil : `fenuafact-profil-400.png`
 - Couverture : `fenuafact-couverture-1640x856.png`
 - Bouton d'action : **Envoyer un message WhatsApp**
