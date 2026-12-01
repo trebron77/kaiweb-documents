@@ -194,7 +194,7 @@ rédaction et enrichissement des e-mails. Il se pilote **à la main**, étape pa
 5. `politique-remboursement.html` (09/10) et `Politique de remboursement v1.1.html` (11/10).
 6. Deux exemplaires du projet de contrat de domiciliation (13/11 et 12/11, tailles différentes).
 7. `Archives/CGU-CGV & annexes/Fichier - Exporter en PDF/` contient des copies des `.docx` courants.
-8. `Statuts-SASU-KaiWeb-Marketing.docx` dans `Archives/` est une faute de frappe pour `Statut SASU.docx` (version d'archive).
+8. `Satut SASU.docx` dans `Archives/` est une faute de frappe pour `Statut SASU.docx` (version d'archive).
 9. One-pager Port Autonome de Papeete : la version PDF de référence (2 pages, 12/11 18:29) est dans `6_One_Pagers_et_Supports/` ; la génération antérieure (HTML + PDF 1 page, 12/11 15:42) est archivée dans `Archives/One_Pagers_v1_2026-11-12/`.
 
 **Dossiers encore vides** (structure prête, à alimenter) : `1_Documentation_Technique`,
