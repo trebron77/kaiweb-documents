@@ -65,3 +65,32 @@ le même jour, et demander les trois éléments ci-dessus par écrit.
   Reste la banque d'origine des fonds (compte joint), pas celle de la société.
 - Un **compte de dépôt du capital** peut être ouvert sur projet de statuts ;
   demander le certificat de dépôt le jour même (voir `Documents_ouverture_compte.md`).
+
+---
+
+## ⚠️ Vérification du 30/11/2026 — grille officielle Banque de Tahiti 2026
+
+La grille **professionnels 2026** de la BT (reçue par mail de Mme DUPONT, `2026-PROS VF.pdf`) contient un
+poste que notre estimation du 24/11 n'avait pas : la **commission de revue annuelle**.
+
+| Poste (pro) | Tarif BT 2026 |
+|---|---|
+| Ouverture de compte ordinaire | GRATUIT |
+| **Tenue de compte** | **1 202 F/mois → 14 424 F/an** |
+| **Commission de revue annuelle** | **1,00 % — minimum de facturation 75 866 F/an** ⚠️ |
+| Commission de mouvement | 0,2 ‰ — minimum 1 128 F/mois |
+| Visa Business Classic | 8 251 F/an |
+| **Attestation de dépôt / d'augmentation de capital** | **5 019 F** (ponctuel) |
+| Compte inactif | 3 580 F/an |
+| Banque à distance (Tiare Phone) | GRATUIT |
+
+**Conséquence :** l'estimation « ≈ 27 960 XPF/an » était **fausse** — elle ne comptait pas la revue annuelle.
+Le plancher réel avoisine **90 000 XPF/an** (14 424 + 75 866), hors carte et hors frais ponctuels.
+
+| Banque | Plancher annuel pro |
+|---|---|
+| **Banque de Polynésie** | ≈ 40 835 XPF |
+| **Banque de Tahiti** | **≈ 90 000 XPF minimum** |
+
+**À faire confirmer par écrit :** si la commission de revue annuelle est réellement due dès la première année,
+et si son minimum s'applique à une société sans activité. C'est le point qui décide du choix de banque.
