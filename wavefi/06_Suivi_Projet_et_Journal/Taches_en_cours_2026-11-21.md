@@ -11,8 +11,8 @@
 | 1 | **Renvoi d'appel `87 04 51 05 → 87 07 70 19` opérationnel** — testé avec un technicien Vini | — |
 | 2 | **Achat matériel Formatik** : borne U6-LR (34 500 TTC) + injecteur U-POE-at-EU (4 900 TTC) = **39 400 TTC**, payé par carte | `04_Finance_et_Comptabilite/2026-11-21-achat-materiel-formatik.md` |
 | 3 | **Comparatif fournisseurs** : Formatik 39 400 contre Cybertech 44 390 → Formatik retenu (− 4 990) | même note |
-| 4 | Statuts : ligne « honoraires relatifs à la relecture par un avocat » **retirée** de l'annexe 3 | `1_Statuts_SASU/Satut SASU.docx` |
-| 5 | Annexe article 15 (état des actes) : **déjà intégrée** au docx, sections 1 à 4 | `1_Statuts_SASU/Satut SASU.docx` |
+| 4 | Statuts : ligne « honoraires relatifs à la relecture par un avocat » **retirée** de l'annexe 3 | `1_Statuts_SASU/Statuts-SASU-KaiWeb-Marketing.docx` |
+| 5 | Annexe article 15 (état des actes) : **déjà intégrée** au docx, sections 1 à 4 | `1_Statuts_SASU/Statuts-SASU-KaiWeb-Marketing.docx` |
 | 6 | **Runbook d'intégration du portail captif** rédigé et publié (fiche Alcatel-Lucent, recette, lexique) | `ops/runbook-integration-portail-captif.pdf` |
 
 ## En attente active

@@ -7,5 +7,5 @@ NE PAS IMPRIMER, NE PAS ENVOYER À LA BANQUE NI À LA CCISM.
 - Statut SASU.html
   Rendu HTML intermédiaire, antérieur aux mêmes corrections.
 
-La version en vigueur est "Satut SASU.docx", dans le dossier parent.
+La version en vigueur est "Statuts-SASU-KaiWeb-Marketing.docx", dans le dossier parent.
 (21/11/2026 — siège, clause 50 %, article 8 à jour)

@@ -40535,7 +40535,7 @@ Se concentrer sur l'Article 15 — Actes accomplis pour le compte de la sociét�
 
 Dresser la liste de tout ce qui a été fait avant la constitution de la SASU (WaveFi) pour l'annexe des statuts, destinée à l'avocat.
 
-Rappel : l'utilisateur a partagé un fichier Satut SASU.docx qui contient les statuts avec encore le capital à 100 000 XPF (à corriger à 200 000 XPF, mais concentrons-nous sur l'Article 15).
+Rappel : l'utilisateur a partagé un fichier Statuts-SASU-KaiWeb-Marketing.docx qui contient les statuts avec encore le capital à 100 000 XPF (à corriger à 200 000 XPF, mais concentrons-nous sur l'Article 15).
 
 Comprendre l'Article 15 (Actes accomplis pour le compte de la société en formation) :
 
@@ -41004,7 +41004,7 @@ Une fois ces petites lignes effacées, ton document sera parfait pour être envo
 Voici la modif en fin de doc. Je mettrai à jours l'article 3 et 4 plus tard. Pour le reste, merci de me dire si le document est conforme.
 分析用户请求：
 
-用户提供了修改后的SASU章程文本（Satut SASU.docx）。
+用户提供了修改后的SASU章程文本（Statuts-SASU-KaiWeb-Marketing.docx）。
 
 用户指出已在文末删除了重复部分（重复的附件和签名块）。
 
@@ -41141,7 +41141,7 @@ The user is confused because my references to page numbers don't match their rea
 
 Identify the Root Cause:
 
-The file provided (Satut SASU.docx) was parsed and displayed to me with artificial "Page X" markers based on text chunks, not actual Word document pagination.
+The file provided (Statuts-SASU-KaiWeb-Marketing.docx) was parsed and displayed to me with artificial "Page X" markers based on text chunks, not actual Word document pagination.
 
 When the user opened the actual Word document, the formatting (fonts, margins, line spacing) compressed the text into 6 pages.
 

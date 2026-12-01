@@ -12,7 +12,7 @@ Versions antérieures, brouillons et pièces remplacées. **Rien n'est supprimé
 | `Creation_Dossiers.bat` | Script de création de l'arborescence (obsolète, conservé pour mémoire) |
 | `deepseek_text_20261011_544a95.txt` | Note de travail |
 
-⚠️ `Satut SASU.docx` = faute de frappe pour « Statut SASU », version archivée du 16/10.
+⚠️ `Statuts-SASU-KaiWeb-Marketing.docx` = faute de frappe pour « Statut SASU », version archivée du 16/10.
 
 **Règle** : quand un document est remplacé, déplacer l'ancienne version ici plutôt que la supprimer,
 et noter la date dans le nom si plusieurs générations coexistent.

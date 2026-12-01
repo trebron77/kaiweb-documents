@@ -8,7 +8,7 @@
 
 | # | Action | Où c'est consigné |
 | --- | --- | --- |
-| 1 | **Statuts corrigés** : clause de libération du capital à 50 % (100 000 FCFP à la création, solde sous 5 ans) et adresse du siège insérée (38 rue du Maréchal Foch, Papeete) | `01_Administratif_et_Juridique/1_Statuts_SASU/Satut SASU.docx` |
+| 1 | **Statuts corrigés** : clause de libération du capital à 50 % (100 000 FCFP à la création, solde sous 5 ans) et adresse du siège insérée (38 rue du Maréchal Foch, Papeete) | `01_Administratif_et_Juridique/1_Statuts_SASU/Statuts-SASU-KaiWeb-Marketing.docx` |
 | 2 | **Décision : avocat non requis** pour les statuts — acte sous seing privé accepté par la CCISM | `01_Administratif_et_Juridique/2_Avocat/DECISION_AVOCAT.md` |
 | 3 | **Checklist d'immatriculation** (pièces, ordre des opérations, budget) | `01_Administratif_et_Juridique/5_CDFE_JOPF/CHECKLIST_CCISM.md` |
 | 4 | **Dossier actifs et PI** (ce qui appartient à qui, apport en nature ou cession) | `01_Administratif_et_Juridique/2_Avocat/ACTIFS_ET_PROPRIETE.md` |
