@@ -9,11 +9,11 @@
 |---|---|---|
 | 1.3 | 11 octobre 2026 | version antérieure, publiée sur le site |
 | 1.4 | 22 novembre 2026 | nouvelle grille tarifaire (9 990 / 26 900 / 79 900 / dès 149 000), quotas d'invités, crédits de support, clause Dodo (art. 4.2) |
-| **Annexe 3 Mentions légales v1.3** | **3 décembre 2026** | Référence aux CGU/CGV portée à la v1.9 |
-| **Annexe 5 SLA v1.3** | **3 décembre 2026** | Référence portée à la v1.9 ; entité corrigée (KaiWeb Marketing) ; dates internes harmonisées |
-| **Annexe 1 DPA v1.2** | **3 décembre 2026** | MyWiFi retiré de la liste des sous-traitants et des transferts |
-| **Annexe 2 Cookies v1.2** | **3 décembre 2026** | MyWiFi retiré des destinataires de cookies |
-| **Annexe 4 v1.3** | **3 décembre 2026** | Politique de confidentialité : **MyWiFi retiré** des destinataires et des transferts vers les États-Unis |
+| **Annexe 3 Mentions légales v1.3** | **3 décembre 2026** | ✅ **publiée le 3/12.**  Référence aux CGU/CGV portée à la v1.9 |
+| **Annexe 5 SLA v1.3** | **3 décembre 2026** | ✅ **publiée le 3/12.**  Référence portée à la v1.9 ; entité corrigée (KaiWeb Marketing) ; dates internes harmonisées |
+| **Annexe 1 DPA v1.2** | **3 décembre 2026** | ✅ **publiée le 3/12.** MyWiFi retiré de la liste des sous-traitants et des transferts |
+| **Annexe 2 Cookies v1.2** | **3 décembre 2026** | ✅ **publiée le 3/12.** MyWiFi retiré des destinataires de cookies |
+| **Annexe 4 v1.3** | **3 décembre 2026** | ✅ **publiée le 3/12.**  Politique de confidentialité : **MyWiFi retiré** des destinataires et des transferts vers les États-Unis |
 | **1.9** | **3 décembre 2026** | **MyWiFi retiré** des sous-traitants : abonnement résilié le 3/12 (échéance 5/12), service rendu par OpenWISP/FreeRADIUS sur notre VPS. Un transfert de données vers les États-Unis en moins |
 | 1.8 | 30 novembre 2026 | ✅ **publiée le 30/11.** **Messenger ajouté** aux canaux de campagne et à la clause anti-spam — le canal est opérationnel et testé de bout en bout |
 | 1.7 | 28 novembre 2026 | **l'Éditeur est nommé « KaiWeb Marketing », exploitant sous le nom commercial WaveFi** — l'entité juridique n'était pas nommée jusque-là |
@@ -86,3 +86,18 @@ Confidentialité v1.2 :
 - **3 décembre 2026** — Statuts SASU, état des actes : la ligne « abonnement à la plateforme MyWiFi »
   précise désormais la **résiliation au 3 décembre 2026** et le remplacement par OpenWISP.
   Le PDF des statuts est à réexporter depuis le `.docx`.
+
+---
+
+## À faire dès l'immatriculation au RCS
+
+Trois documents portent une mention provisoire qu'il faudra remplacer par le numéro TAHITI réel :
+
+| Document | Mention actuelle | À remplacer par |
+|---|---|---|
+| **CGU** (v1.9) | `[TAHITI en cours d'attribution]` | le numéro TAHITI |
+| **Annexe 1 DPA** (v1.2) | `[TAHITI en cours d'attribution]` | le numéro TAHITI |
+| **Annexe 3 Mentions légales** (v1.3) | « RCS de Papeete — En cours d'immatriculation » | le numéro TAHITI |
+
+**Procédure :** CGU → v1.10 · DPA → v1.3 · Mentions légales → v1.4, puis republication et mise à jour de ce journal.
+C'est la **seule** mention provisoire qui subsiste dans le corpus légal — tout le reste est définitif.
