@@ -43,13 +43,17 @@ Questions à poser, dans l'ordre :
 
 ## Les chiffres à avoir en tête
 
-| Poste BDP | Montant |
+| Poste BDP — chiffres annoncés le 3/12 | Montant |
 |---|---|
-| Tenue de compte | 12 700 F/an |
-| **Revue annuelle** | **28 135 F/an** |
-| **Total estimé** | **≈ 40 835 F/an** |
+| **Frais bancaires** | **4 600 F/mois → 55 200 F/an** |
+| **Revue annuelle** | **29 000 F/an** |
+| **Total** | **84 200 F/an** |
 
-C'est **deux fois moins cher** que la Banque de Tahiti sur la base de sa grille 2026. À garder en réserve : ne pas le dire, mais le savoir.
+**Ce n'est pas 40 835 F comme l'estimait notre comparatif du 24/11** : la tenue de compte publique (12 700 F)
+ne reflète pas les frais réels. Le vrai chiffre est deux fois plus élevé.
+
+**Mais la BDP reste la moins chère** : la BT, avec sa revue minimale de 75 866 F, revient à 94 000–97 700 F
+compte personnel compris. Et la BDP ne pose **aucune condition commerciale**.
 
 ---
 

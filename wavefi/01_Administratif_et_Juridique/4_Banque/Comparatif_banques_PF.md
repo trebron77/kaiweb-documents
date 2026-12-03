@@ -94,3 +94,40 @@ Le plancher réel avoisine **90 000 XPF/an** (14 424 + 75 866), hors carte et ho
 
 **À faire confirmer par écrit :** si la commission de revue annuelle est réellement due dès la première année,
 et si son minimum s'applique à une société sans activité. C'est le point qui décide du choix de banque.
+
+---
+
+## Chiffres réels annoncés par la BDP — 3 décembre 2026
+
+Madame PIIRAI a donné oralement les montants lors de l'échange du 3/12 :
+
+| Poste BDP (compte professionnel) | Montant |
+|---|---|
+| **Frais bancaires** | **4 600 XPF/mois** → **55 200 F/an** |
+| **Revue annuelle** | **29 000 F/an** |
+| **Total** | **84 200 F/an** (≈ 7 017 F/mois) |
+
+**L'estimation du 24/11 (≈ 40 835 F/an) était donc fausse par sous-estimation** : elle prenait la tenue de
+compte de la grille publique (12 700 F/an) sans les frais réels constatés.
+
+### Comparaison à jour
+
+| Banque | Coût annuel | Compte personnel exigé | Total réel |
+|---|---|---|---|
+| **Banque de Polynésie** | **84 200 F** | ❌ non | **84 200 F** |
+| **Banque de Tahiti** | ≈ 90 290 F *(tenue 14 424 + revue min 75 866)* | ✅ **oui** — 3 804 à 7 408 F/an | **94 000 à 97 700 F** |
+
+**Conséquence : la BDP est à la fois la moins chère et la seule à ne poser aucune condition commerciale.**
+
+### Questions à poser sur ces 4 600 F/mois
+
+1. Que comprennent-ils exactement — tenue de compte, banque à distance, **commission de mouvement** ?
+2. Le montant est-il **forfaitaire** ou dépend-il du nombre d'opérations ?
+3. La **revue annuelle de 29 000 F** est-elle fixe, ou calculée en pourcentage des mouvements ?
+4. Une **réduction la première année** est-elle possible pour une société en formation ?
+
+### Conséquence sur le prévisionnel
+
+Le prévisionnel remis aux banques retient **54 350 F de charges fixes mensuelles** sans détailler la ligne
+bancaire. Si celle-ci y figurait pour ~1 000 F, l'écart réel est de **~3 600 F/mois, soit 43 000 F/an**.
+À corriger avant de le présenter à la Banque de Tahiti.
