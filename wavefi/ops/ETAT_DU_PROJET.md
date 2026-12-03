@@ -219,3 +219,26 @@ Ne pas éditer celui de l'extérieur : les modifications n'arriveraient jamais s
 | **Quotas de messages** | comptés localement, tests exclus | à confronter aux `pricing_analytics` de Meta |
 
 **Règle :** un statut d'abonnement ne se **calcule** pas, il se **lit** chez celui qui encaisse. Tant qu'il n'y a pas de client, la correction d'affichage suffit ; au premier abonné, elle doit être remplacée.
+
+---
+
+## 11. Abonnement MyWiFi — résilié le 3 décembre 2026
+
+| Élément | Valeur |
+|---|---|
+| Plan | MyWiFi **Connect** — 199 $US/mois (facturé **184,47 €**) |
+| Soit en XPF | ≈ **22 000 XPF/mois** — **≈ 264 000 XPF/an** |
+| Souscription | mai 2020 (exploitation d'Option Wif, arrêtée en mai 2023) |
+| **Résiliation** | **3/12/2026**, via le portail Stripe. **Accès jusqu'au 5/12/2026**, aucun prélèvement ensuite |
+| Coût évité | **≈ 264 000 XPF par an** |
+
+**Pourquoi c'était inutile :** le service rendu (RADIUS et portail captif) est assuré depuis 2026 par
+**OpenWISP + FreeRADIUS sur le VPS** (`MAINTENANCE_VPS.md`), et depuis le 29/11 par le **portail intégré
+de la borne UniFi**. MyWiFi n'était plus appelé par l'application.
+
+**Conséquence juridique :** la **CGU passe en v1.9** et le retire de la liste des sous-traitants
+(`Annexe 4` / politique de confidentialité à vérifier sur le même point). Un transfert de données vers
+les États-Unis disparaît de la déclaration.
+
+> **À surveiller :** aucun prélèvement ne doit apparaître en janvier 2027. Le mail de confirmation Stripe
+> fait foi en cas de contestation.
