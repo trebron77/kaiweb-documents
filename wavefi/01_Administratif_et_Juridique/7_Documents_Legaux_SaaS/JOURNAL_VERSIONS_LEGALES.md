@@ -78,3 +78,9 @@ Confidentialité v1.2 :
 - barème de compensation de la CGU remplacé par un renvoi à l'annexe 5 (SLA) — les deux barèmes divergeaient sous 90 % ;
 - plus aucun « [à compléter] » (dépôt de marque, assureur, médiateur) ;
 - dates de mise à jour et de révision alignées sur le 28 novembre.
+
+## Hors documents légaux
+
+- **3 décembre 2026** — Statuts SASU, état des actes : la ligne « abonnement à la plateforme MyWiFi »
+  précise désormais la **résiliation au 3 décembre 2026** et le remplacement par OpenWISP.
+  Le PDF des statuts est à réexporter depuis le `.docx`.

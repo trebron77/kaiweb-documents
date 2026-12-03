@@ -22,7 +22,7 @@
 | 1 | **Borne U6-LR** — livraison, puis **demander un bon de livraison daté** (payée d'avance) | **mardi 24/11** | fournisseur |
 | 2 | **PAP** — copie du commandant attendue ; **SMS de relance** s'il n'y a rien | **mardi 24/11** | le commandant |
 | 3 | **Contrôleur UniFi sur le VPS** — à installer avant l'arrivée de la borne | avant le 24/11 | rien |
-| 4 | **MyWiFi** — résiliation : aucun lieu à exporter ; puis corriger la CGV v1.4 et l'annexe 4 | — | décision prise |
+| 4 | **MyWiFi** — ✅ **résilié le 3/12/2026** (portail Stripe, échéance 5/12). Aucun lieu à exporter. CGU v1.9, DPA v1.2, Cookies v1.2, Annexe 4 v1.3 | `ops/ETAT_DU_PROJET.md` §11 | **fait** |
 | 5 | **CGV v1.4 + annexe SLA v1.2** — brouillons prêts (quotas, classement, franchise en base) | — | validation |
 | 6 | **Devis PAP DEV-2026-001** — prêt (2 268 000 XPF année 1), **inexpediable avant le TAHITI** | — | immatriculation |
 
