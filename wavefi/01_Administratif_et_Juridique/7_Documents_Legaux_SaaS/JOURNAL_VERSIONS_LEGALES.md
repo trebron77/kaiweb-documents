@@ -9,6 +9,8 @@
 |---|---|---|
 | 1.3 | 11 octobre 2026 | version antérieure, publiée sur le site |
 | 1.4 | 22 novembre 2026 | nouvelle grille tarifaire (9 990 / 26 900 / 79 900 / dès 149 000), quotas d'invités, crédits de support, clause Dodo (art. 4.2) |
+| **Annexe 3 Mentions légales v1.3** | **3 décembre 2026** | Référence aux CGU/CGV portée à la v1.9 |
+| **Annexe 5 SLA v1.3** | **3 décembre 2026** | Référence portée à la v1.9 ; entité corrigée (KaiWeb Marketing) ; dates internes harmonisées |
 | **Annexe 1 DPA v1.2** | **3 décembre 2026** | MyWiFi retiré de la liste des sous-traitants et des transferts |
 | **Annexe 2 Cookies v1.2** | **3 décembre 2026** | MyWiFi retiré des destinataires de cookies |
 | **Annexe 4 v1.3** | **3 décembre 2026** | Politique de confidentialité : **MyWiFi retiré** des destinataires et des transferts vers les États-Unis |
