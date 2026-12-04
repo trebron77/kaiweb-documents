@@ -18,6 +18,7 @@
 | Frais du prestataire de paiement | 4 % des encaissements |
 | Prestations d'intégration | **non anticipées sur l'exercice 1** |
 | Frais bancaires | **84 200 XPF/an** (4 600/mois + revue annuelle 29 000 — grille BDP du 3/12) |
+| Compte personnel | **non retenu** — hypothèse : le compte professionnel suffit. S'il était exigé, ajouter 3 804 à 7 408 XPF/an selon la carte |
 
 Le rythme retenu correspond à environ un nouveau client par trimestre la première année, puis deux
 par trimestre. C'est le rythme de la prospection en cours, pas une ambition.
