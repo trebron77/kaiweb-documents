@@ -114,10 +114,12 @@ compte de la grille publique (12 700 F/an) sans les frais réels constatés.
 
 | Banque | Coût annuel | Compte personnel exigé | Total réel |
 |---|---|---|---|
-| **Banque de Polynésie** | **84 200 F** | ❌ non | **84 200 F** |
+| **Banque de Polynésie** | **84 200 F** | **aucune condition évoquée** | **84 200 F** |
 | **Banque de Tahiti** | ≈ 90 290 F *(tenue 14 424 + revue min 75 866)* | ✅ **oui** — 3 804 à 7 408 F/an | **94 000 à 97 700 F** |
 
-**Conséquence : la BDP est à la fois la moins chère et la seule à ne poser aucune condition commerciale.**
+**Conséquence : la BDP est la moins chère.** Elle n'a **pas évoqué** de condition d'ouverture d'un compte
+personnel — mais elle ne l'a pas écartée non plus : la question n'a pas été posée, ni par elle ni par nous.
+**À clarifier par écrit** avant de s'engager.
 
 ### Questions à poser sur ces 4 600 F/mois
 

@@ -38,6 +38,7 @@ Questions à poser, dans l'ordre :
 3. « La quittance vous parviendra **lundi 7 décembre** au plus tard. Est-ce compatible avec votre calendrier ? »
 4. « À quelle **date** puis-je espérer une décision ? »
 5. « Le **compte de dépôt de capital** peut-il être ouvert avant l'immatriculation, et sous quel délai l'attestation est-elle délivrée ? »
+6. « Faut-il ouvrir un **compte personnel** chez vous en complément du compte professionnel ? » — *la BT l'exige ; savoir si la BDP aussi change la comparaison*
 
 > **La question 5 est la plus importante.** L'attestation de dépôt débloque l'immatriculation, qui débloque tout le reste de la chaîne.
 
@@ -53,7 +54,10 @@ Questions à poser, dans l'ordre :
 ne reflète pas les frais réels. Le vrai chiffre est deux fois plus élevé.
 
 **Mais la BDP reste la moins chère** : la BT, avec sa revue minimale de 75 866 F, revient à 94 000–97 700 F
-compte personnel compris. Et la BDP ne pose **aucune condition commerciale**.
+compte personnel compris.
+
+⚠️ **Attention : la BDP n'a PAS évoqué de compte personnel — mais elle ne l'a pas écarté non plus.**
+La question n'a jamais été posée. Ne pas la considérer comme acquise.
 
 ---
 
