@@ -78,6 +78,18 @@ La question n'a jamais été posée. Ne pas la considérer comme acquise.
 | 30/11 après-midi | **Appel** : elle accepte le dossier **si un compte personnel est ouvert** |
 | 1/12 ou 2/12 | Question écrite envoyée sur la **commission de revue annuelle** — réponse attendue |
 
+## Ce qui lui a été envoyé
+
+| Pièce | État |
+|---|---|
+| Prévisionnel sur 3 ans | ✅ envoyé |
+| Pièce d'identité | ✅ envoyée |
+| **Attestation d'hébergement** | ✅ envoyée |
+| **Avenant au contrat de travail** | ✅ envoyé |
+| Projet de statuts | ✅ envoyé |
+| **CV** | ❌ **jamais envoyé** — elle ne l'a pas demandé (contrairement à la BDP) |
+| Quittance d'électricité | ❌ non fournie |
+
 ## Les deux conditions
 
 ### A. Le compte personnel
