@@ -1,426 +1,105 @@
 %PDF-1.4
-%âãÏÓ
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Count 2 /Kids [7 0 R 9 0 R] >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<<
+/BaseFont /Times-Roman /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+<<
+/BaseFont /Times-Bold /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+<<
+/BaseFont /Times-Italic /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
 endobj
 6 0 obj
-<< /Length 16627 >>
-stream
-BT /F1 7.4 Tf 1 0 0 1 57.00 34 Tm (KaiWeb Marketing \227 Pr\351visionnel d'activit\351 sur 3 exercices) Tj ET
-BT /F1 7.4 Tf 1 0 0 1 512.28 34 Tm (1 / 2) Tj ET
-0.75 0.75 0.75 RG 0.5 w 57.00 44 m 538.28 44 l S
-0 0 0 rg BT /F2 17.00 Tf 1 0 0 1 57.00 784.89 Tm (Pr\351visionnel d'activit\351 \227 trois exercices) Tj ET
-0.15 0.31 0.44 RG 1.2 w 57.00 759.89 m 147.00 759.89 l S
-0 0 0 rg BT /F1 9.20 Tf 1 0 0 1 71.00 745.89 Tm (KaiWeb Marketing \267 SASU en formation \267 25 novembre 2026 Exercice 1 : douze premiers mois d'exploitation.) Tj ET
-0 0 0 rg BT /F1 9.20 Tf 1 0 0 1 71.00 733.29 Tm (Montants en francs pacifique \(XPF\). ) Tj ET
-0 0 0 rg BT /F2 9.20 Tf 1 0 0 1 220.31 733.29 Tm (Les hypoth\350ses sont explicites : c'est ce que la banque doit pouvoir) Tj ET
-0 0 0 rg BT /F2 9.20 Tf 1 0 0 1 71.00 720.69 Tm (discuter.) Tj ET
-0.15 0.31 0.44 RG 2 w 59.00 755.89 m 59.00 710.09 l S
-0 0 0 rg BT /F2 12.50 Tf 1 0 0 1 57.00 696.09 Tm (Hypoth\350ses retenues) Tj ET
-0.93 0.93 0.93 rg 57.00 664.09 481.28 11.50 re f
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 666.59 Tm (Hypoth\350se) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 236.64 666.59 Tm (Valeur) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 664.09 m 57.00 675.59 l S
-0.72 0.72 0.72 RG 0.6 w 232.64 664.09 m 232.64 675.59 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 664.09 m 538.28 664.09 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 652.09 Tm (Abonnement Starter) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 236.64 652.09 Tm (9 990 XPF/mois) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 649.59 m 57.00 661.09 l S
-0.72 0.72 0.72 RG 0.6 w 232.64 649.59 m 232.64 661.09 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 649.59 m 538.28 649.59 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 637.59 Tm (Abonnement Pro) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 236.64 637.59 Tm (26 900 XPF/mois) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 635.09 m 57.00 646.59 l S
-0.72 0.72 0.72 RG 0.6 w 232.64 635.09 m 232.64 646.59 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 635.09 m 538.28 635.09 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 623.09 Tm (Abonnement Business) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 236.64 623.09 Tm (79 900 XPF/mois) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 620.59 m 57.00 632.09 l S
-0.72 0.72 0.72 RG 0.6 w 232.64 620.59 m 232.64 632.09 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 620.59 m 538.28 620.59 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 608.59 Tm (Clients actifs \227 fin d'exercice 1) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 236.64 608.59 Tm (4) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 241.25 608.59 Tm ( \(2 Starter, 2 Pro\)) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 606.09 m 57.00 617.59 l S
-0.72 0.72 0.72 RG 0.6 w 232.64 606.09 m 232.64 617.59 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 606.09 m 538.28 606.09 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 594.09 Tm (Clients actifs \227 fin d'exercice 2) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 236.64 594.09 Tm (10) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 245.87 594.09 Tm ( \(4 Starter, 4 Pro, 2 Business\)) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 591.59 m 57.00 603.09 l S
-0.72 0.72 0.72 RG 0.6 w 232.64 591.59 m 232.64 603.09 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 591.59 m 538.28 591.59 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 579.59 Tm (Clients actifs \227 fin d'exercice 3) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 236.64 579.59 Tm (20) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 245.87 579.59 Tm ( \(8 Starter, 8 Pro, 4 Business\)) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 577.09 m 57.00 588.59 l S
-0.72 0.72 0.72 RG 0.6 w 232.64 577.09 m 232.64 588.59 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 577.09 m 538.28 577.09 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 565.09 Tm (Messages WhatsApp par client) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 236.64 565.09 Tm (250 \340 300 par mois, ) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 312.30 565.09 Tm (5,97 XPF l'unit\351) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 373.32 565.09 Tm ( \(tarif Meta v\351rifi\351\)) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 562.59 m 57.00 574.09 l S
-0.72 0.72 0.72 RG 0.6 w 232.64 562.59 m 232.64 574.09 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 562.59 m 538.28 562.59 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 550.59 Tm (Frais du prestataire de paiement) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 236.64 550.59 Tm (4 % des encaissements) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 548.09 m 57.00 559.59 l S
-0.72 0.72 0.72 RG 0.6 w 232.64 548.09 m 232.64 559.59 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 548.09 m 538.28 548.09 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 536.09 Tm (Prestations d'int\351gration) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 236.64 536.09 Tm (non anticip\351es sur l'exercice 1) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 533.59 m 57.00 545.09 l S
-0.72 0.72 0.72 RG 0.6 w 232.64 533.59 m 232.64 545.09 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 533.59 m 538.28 533.59 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 530.59 m 538.28 530.59 l S
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 57.00 518.59 Tm (Le rythme retenu correspond \340 environ un nouveau client par trimestre la premi\350re ann\351e, puis deux par) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 57.00 505.19 Tm (trimestre. C'est le rythme de la prospection en cours, pas une ambition.) Tj ET
-0 0 0 rg BT /F2 12.50 Tf 1 0 0 1 57.00 485.29 Tm (Compte de r\351sultat pr\351visionnel) Tj ET
-0.93 0.93 0.93 rg 57.00 453.29 481.28 11.50 re f
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 455.79 Tm (Poste) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 339.75 455.79 Tm (Exercice 1) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 407.26 455.79 Tm (Exercice 2) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 474.77 455.79 Tm (Exercice 3) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 453.29 m 57.00 464.79 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 453.29 m 335.75 464.79 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 453.29 m 403.26 464.79 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 453.29 m 470.77 464.79 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 453.29 m 538.28 453.29 l S
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 61.00 441.29 Tm (Abonnements) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 369.26 441.29 Tm (885 360) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 429.85 441.29 Tm (3 688 320) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 497.36 441.29 Tm (7 376 640) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 438.79 m 57.00 450.29 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 438.79 m 335.75 450.29 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 438.79 m 403.26 450.29 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 438.79 m 470.77 450.29 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 438.79 m 538.28 438.79 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 426.79 Tm (Prestations d'int\351gration) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 339.75 426.79 Tm (\227) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 436.77 426.79 Tm (480 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 504.28 426.79 Tm (960 000) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 424.29 m 57.00 435.79 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 424.29 m 335.75 435.79 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 424.29 m 403.26 435.79 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 424.29 m 470.77 435.79 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 424.29 m 538.28 424.29 l S
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 61.00 412.29 Tm (Produits d'exploitation) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 369.26 412.29 Tm (885 360) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 429.85 412.29 Tm (4 168 320) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 497.36 412.29 Tm (8 336 640) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 409.79 m 57.00 421.29 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 409.79 m 335.75 421.29 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 409.79 m 403.26 421.29 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 409.79 m 470.77 421.29 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 409.79 m 538.28 409.79 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 397.79 Tm (Messages WhatsApp) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 373.88 397.79 Tm (72 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 436.77 397.79 Tm (216 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 504.28 397.79 Tm (432 000) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 395.29 m 57.00 406.79 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 395.29 m 335.75 406.79 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 395.29 m 403.26 406.79 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 395.29 m 470.77 406.79 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 395.29 m 538.28 395.29 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 383.29 Tm (Frais de paiement \(4 %\)) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 373.88 383.29 Tm (35 400) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 436.77 383.29 Tm (166 733) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 504.28 383.29 Tm (333 466) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 380.79 m 57.00 392.29 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 380.79 m 335.75 392.29 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 380.79 m 403.26 392.29 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 380.79 m 470.77 392.29 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 380.79 m 538.28 380.79 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 368.79 Tm (H\351bergement et infrastructure) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 378.49 368.79 Tm (9 200) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 446.00 368.79 Tm (9 200) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 508.90 368.79 Tm (12 000) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 366.29 m 57.00 377.79 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 366.29 m 335.75 377.79 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 366.29 m 403.26 377.79 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 366.29 m 470.77 377.79 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 366.29 m 538.28 366.29 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 354.29 Tm (Noms de domaine) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 378.49 354.29 Tm (3 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 446.00 354.29 Tm (3 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 513.51 354.29 Tm (3 000) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 351.79 m 57.00 363.29 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 351.79 m 335.75 363.29 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 351.79 m 403.26 363.29 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 351.79 m 470.77 363.29 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 351.79 m 538.28 351.79 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 339.79 Tm (Outils de d\351veloppement) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 373.88 339.79 Tm (60 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 441.39 339.79 Tm (90 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 504.28 339.79 Tm (120 000) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 337.29 m 57.00 348.79 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 337.29 m 335.75 348.79 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 337.29 m 403.26 348.79 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 337.29 m 470.77 348.79 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 337.29 m 538.28 337.29 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 325.29 Tm (Comptabilit\351) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 369.26 325.29 Tm (150 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 436.77 325.29 Tm (180 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 504.28 325.29 Tm (220 000) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 322.79 m 57.00 334.29 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 322.79 m 335.75 334.29 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 322.79 m 403.26 334.29 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 322.79 m 470.77 334.29 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 322.79 m 538.28 322.79 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 310.79 Tm (Assurance professionnelle) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 373.88 310.79 Tm (60 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 441.39 310.79 Tm (70 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 508.90 310.79 Tm (80 000) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 308.29 m 57.00 319.79 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 308.29 m 335.75 319.79 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 308.29 m 403.26 319.79 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 308.29 m 470.77 319.79 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 308.29 m 538.28 308.29 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 296.29 Tm (Cotisation CCISM) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 373.88 296.29 Tm (30 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 441.39 296.29 Tm (40 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 508.90 296.29 Tm (60 000) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 293.79 m 57.00 305.29 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 293.79 m 335.75 305.29 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 293.79 m 403.26 305.29 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 293.79 m 470.77 305.29 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 293.79 m 538.28 293.79 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 281.79 Tm (D\351placements et prospection) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 373.88 281.79 Tm (40 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 441.39 281.79 Tm (60 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 508.90 281.79 Tm (80 000) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 279.29 m 57.00 290.79 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 279.29 m 335.75 290.79 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 279.29 m 403.26 290.79 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 279.29 m 470.77 290.79 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 279.29 m 538.28 279.29 l S
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 61.00 267.29 Tm (Charges d'exploitation) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 369.26 267.29 Tm (459 600) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 436.77 267.29 Tm (834 933) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 497.36 267.29 Tm (1 340 466) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 264.79 m 57.00 276.29 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 264.79 m 335.75 276.29 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 264.79 m 403.26 276.29 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 264.79 m 470.77 276.29 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 264.79 m 538.28 264.79 l S
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 61.00 252.79 Tm (R\351sultat avant r\351mun\351ration) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 369.26 252.79 Tm (425 760) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 429.85 252.79 Tm (3 333 387) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 497.36 252.79 Tm (6 996 174) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 250.29 m 57.00 261.79 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 250.29 m 335.75 261.79 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 250.29 m 403.26 261.79 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 250.29 m 470.77 261.79 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 250.29 m 538.28 250.29 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 238.29 Tm (R\351mun\351ration du dirigeant) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 369.26 238.29 Tm (300 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 436.77 238.29 Tm (900 000) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 497.36 238.29 Tm (2 000 000) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 235.79 m 57.00 247.29 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 235.79 m 335.75 247.29 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 235.79 m 403.26 247.29 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 235.79 m 470.77 247.29 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 235.79 m 538.28 235.79 l S
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 61.00 223.79 Tm (R\351sultat avant imp\364t) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 369.26 223.79 Tm (125 760) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 429.85 223.79 Tm (2 433 387) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 497.36 223.79 Tm (4 996 174) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 221.29 m 57.00 232.79 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 221.29 m 335.75 232.79 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 221.29 m 403.26 232.79 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 221.29 m 470.77 232.79 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 221.29 m 538.28 221.29 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 209.29 Tm (Marge) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 339.75 209.29 Tm (14 %) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 407.26 209.29 Tm (58 %) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 474.77 209.29 Tm (60 %) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 206.79 m 57.00 218.29 l S
-0.72 0.72 0.72 RG 0.6 w 335.75 206.79 m 335.75 218.29 l S
-0.72 0.72 0.72 RG 0.6 w 403.26 206.79 m 403.26 218.29 l S
-0.72 0.72 0.72 RG 0.6 w 470.77 206.79 m 470.77 218.29 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 206.79 m 538.28 206.79 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 203.79 m 538.28 203.79 l S
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 57.00 191.79 Tm (L'imp\364t sur les b\351n\351fices n'est pas calcul\351 : le r\351gime applicable sera arr\352t\351 avec le comptable apr\350s) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 57.00 178.39 Tm (immatriculation. Les montants ci-dessus sont des r\351sultats avant imp\364t.) Tj ET
-0 0 0 rg BT /F2 12.50 Tf 1 0 0 1 57.00 158.49 Tm (Tarifs Meta v\351rifi\351s \227 27 novembre 2026) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 57.00 137.99 Tm (La Polyn\351sie fran\347aise n'a pas de ligne sur la grille tarifaire de Meta : elle rel\350ve de la r\351gion ) Tj ET
-0 0 0 rg BT /F2 10.00 Tf 1 0 0 1 467.98 137.99 Tm (\253 Other \273) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 509.69 137.99 Tm (, au) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 57.00 124.59 Tm (tarif suivant \(1 \200 = 119,33 XPF\) :) Tj ET
-0.93 0.93 0.93 rg 57.00 97.19 481.28 11.50 re f
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 99.69 Tm (Cat\351gorie) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 105.44 99.69 Tm (Tarif Meta) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 335.30 99.69 Tm (En XPF) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 97.19 m 57.00 108.69 l S
-0.72 0.72 0.72 RG 0.6 w 101.44 97.19 m 101.44 108.69 l S
-0.72 0.72 0.72 RG 0.6 w 331.30 97.19 m 331.30 108.69 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 97.19 m 538.28 97.19 l S
-endstream
+<<
+/Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+<<
+/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 8 0 obj
-<< /Length 9750 >>
-stream
-BT /F1 7.4 Tf 1 0 0 1 57.00 34 Tm (KaiWeb Marketing \227 Pr\351visionnel d'activit\351 sur 3 exercices) Tj ET
-BT /F1 7.4 Tf 1 0 0 1 512.28 34 Tm (2 / 2) Tj ET
-0.75 0.75 0.75 RG 0.5 w 57.00 44 m 538.28 44 l S
-0.93 0.93 0.93 rg 57.00 773.39 481.28 11.50 re f
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 775.89 Tm (Cat\351gorie) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 105.44 775.89 Tm (Tarif Meta) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 335.30 775.89 Tm (En XPF) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 773.39 m 57.00 784.89 l S
-0.72 0.72 0.72 RG 0.6 w 101.44 773.39 m 101.44 784.89 l S
-0.72 0.72 0.72 RG 0.6 w 331.30 773.39 m 331.30 784.89 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 773.39 m 538.28 773.39 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 761.39 Tm (Marketing) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 105.44 761.39 Tm (0,0500 \200) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 499.68 761.39 Tm (5,97 XPF) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 758.89 m 57.00 770.39 l S
-0.72 0.72 0.72 RG 0.6 w 101.44 758.89 m 101.44 770.39 l S
-0.72 0.72 0.72 RG 0.6 w 331.30 758.89 m 331.30 770.39 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 758.89 m 538.28 758.89 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 746.89 Tm (Utilitaire) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 105.44 746.89 Tm (0,0064 \200) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 499.68 746.89 Tm (0,76 XPF) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 744.39 m 57.00 755.89 l S
-0.72 0.72 0.72 RG 0.6 w 101.44 744.39 m 101.44 755.89 l S
-0.72 0.72 0.72 RG 0.6 w 331.30 744.39 m 331.30 755.89 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 744.39 m 538.28 744.39 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 732.39 Tm (Service) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 105.44 732.39 Tm (0,0064 \200) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 499.68 732.39 Tm (0,76 XPF) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 729.89 m 57.00 741.39 l S
-0.72 0.72 0.72 RG 0.6 w 101.44 729.89 m 101.44 741.39 l S
-0.72 0.72 0.72 RG 0.6 w 331.30 729.89 m 331.30 741.39 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 729.89 m 538.28 729.89 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 726.89 m 538.28 726.89 l S
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 57.00 714.89 Tm (Meta ne facture que les messages ) Tj ET
-0 0 0 rg BT /F2 10.00 Tf 1 0 0 1 212.63 714.89 Tm (livr\351s) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 238.76 714.89 Tm (. S'y ajoutent deux gratuit\351s : ) Tj ET
-0 0 0 rg BT /F2 10.00 Tf 1 0 0 1 370.19 714.89 Tm (1 000 messages de service par) Tj ET
-0 0 0 rg BT /F2 10.00 Tf 1 0 0 1 57.00 701.49 Tm (mois) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 80.34 701.49 Tm ( et par num\351ro, et les messages dans une fen\352tre publicitaire \253 Click to WhatsApp \273.) Tj ET
-0 0 0 rg BT /F2 10.00 Tf 1 0 0 1 57.00 685.59 Tm (Le levier \340 exploiter :) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 156.49 685.59 Tm ( un message utilitaire co\373te huit fois moins qu'un message marketing. Le mod\350le) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 57.00 672.19 Tm (demande_avis est aujourd'hui class\351 en marketing ; une demande d'avis cons\351cutive \340 une visite rel\350ve du) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 57.00 658.79 Tm (suivi de visite et pourrait \352tre d\351pos\351e en utilitaire. Sur 1 000 demandes par mois, l'\351cart repr\351sente ) Tj ET
-0 0 0 rg BT /F2 10.00 Tf 1 0 0 1 501.33 658.79 Tm (5 200) Tj ET
-0 0 0 rg BT /F2 10.00 Tf 1 0 0 1 57.00 645.39 Tm (XPF mensuels) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 125.36 645.39 Tm (. Le risque est nul : si Meta reclassifie, le tarif marketing s'applique, sans p\351nalit\351.) Tj ET
-0 0 0 rg BT /F2 12.50 Tf 1 0 0 1 57.00 625.49 Tm (Le chiffre qui compte : le point mort) Tj ET
-0.93 0.93 0.93 rg 57.00 593.49 481.28 11.50 re f
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 595.99 Tm (\311l\351ment) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 394.29 595.99 Tm (Valeur) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 593.49 m 57.00 604.99 l S
-0.72 0.72 0.72 RG 0.6 w 390.29 593.49 m 390.29 604.99 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 593.49 m 538.28 593.49 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 581.49 Tm (Charges fixes mensuelles, r\351mun\351ration incluse \(exercice 1\)) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 490.45 581.49 Tm (54 350 XPF) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 578.99 m 57.00 590.49 l S
-0.72 0.72 0.72 RG 0.6 w 390.29 578.99 m 390.29 590.49 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 578.99 m 538.28 578.99 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 566.99 Tm (Couvert par) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 394.29 566.99 Tm (2 abonnements Pro) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 564.49 m 57.00 575.99 l S
-0.72 0.72 0.72 RG 0.6 w 390.29 564.49 m 390.29 575.99 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 564.49 m 538.28 564.49 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 552.49 Tm (ou par) Tj ET
-0 0 0 rg BT /F2 8.30 Tf 1 0 0 1 394.29 552.49 Tm (1 seul abonnement Business) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 549.99 m 57.00 561.49 l S
-0.72 0.72 0.72 RG 0.6 w 390.29 549.99 m 390.29 561.49 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 549.99 m 538.28 549.99 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 546.99 m 538.28 546.99 l S
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 57.00 534.99 Tm (Autrement dit : ) Tj ET
-0 0 0 rg BT /F2 10.00 Tf 1 0 0 1 124.81 534.99 Tm (l'exploitation devient b\351n\351ficiaire d\350s deux clients Pro) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 382.28 534.99 Tm (, ou d\350s un client Business. Le) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 57.00 521.59 Tm (risque de perte structurelle est donc tr\350s faible \227 la seule vraie incertitude porte sur le rythme d'acquisition,) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 57.00 508.19 Tm (pas sur la rentabilit\351 unitaire.) Tj ET
-0 0 0 rg BT /F2 12.50 Tf 1 0 0 1 57.00 488.29 Tm (Ce qui n'est pas compt\351, et qui pourrait am\351liorer l'ensemble) Tj ET
-0.93 0.93 0.93 rg 57.00 456.29 481.28 11.50 re f
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 458.79 Tm (\311l\351ment) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 377.34 458.79 Tm (Montant potentiel) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 456.29 m 57.00 467.79 l S
-0.72 0.72 0.72 RG 0.6 w 373.34 456.29 m 373.34 467.79 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 456.29 m 538.28 456.29 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 444.29 Tm (Devis remis au Port autonome de Papeete \227 int\351gration) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 377.34 444.29 Tm (480 000 XPF \(une fois\)) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 441.79 m 57.00 453.29 l S
-0.72 0.72 0.72 RG 0.6 w 373.34 441.79 m 373.34 453.29 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 441.79 m 538.28 441.79 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 429.79 Tm (Abonnement du m\352me site, formule Entreprise) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 377.34 429.79 Tm (\340 partir de 149 000 XPF/mois) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 427.29 m 57.00 438.79 l S
-0.72 0.72 0.72 RG 0.6 w 373.34 427.29 m 373.34 438.79 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 427.29 m 538.28 427.29 l S
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 61.00 415.29 Tm (Prestations d'int\351gration pour d'autres grands comptes) Tj ET
-0 0 0 rg BT /F1 8.30 Tf 1 0 0 1 377.34 415.29 Tm (480 000 XPF par site) Tj ET
-0.72 0.72 0.72 RG 0.6 w 57.00 412.79 m 57.00 424.29 l S
-0.72 0.72 0.72 RG 0.6 w 373.34 412.79 m 373.34 424.29 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 412.79 m 538.28 412.79 l S
-0.72 0.72 0.72 RG 0.6 w 57.00 409.79 m 538.28 409.79 l S
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 57.00 397.79 Tm (Ces montants ne figurent pas dans le pr\351visionnel : un cycle de d\351cision public se compte en mois, et un) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 57.00 384.39 Tm (pr\351visionnel qui int\350gre un contrat non sign\351 n'est pas un pr\351visionnel, c'est un pari. Ils repr\351sentent le) Tj ET
-0 0 0 rg BT /F2 10.00 Tf 1 0 0 1 57.00 370.99 Tm (potentiel) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 98.67 370.99 Tm (, pas la pr\351vision.) Tj ET
-0 0 0 rg BT /F2 12.50 Tf 1 0 0 1 57.00 351.09 Tm (Ce qu'il faut confirmer avant remise) Tj ET
-0.35 0.35 0.35 RG 0.6 w 60.00 333.59 m 65.00 333.59 l S
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 73.00 330.59 Tm ([ ] Co\373t r\351el de la ) Tj ET
-0 0 0 rg BT /F2 10.00 Tf 1 0 0 1 151.93 330.59 Tm (comptabilit\351) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 210.83 330.59 Tm ( \(fourchette 120 000 \340 200 000 XPF/an pour une SASU\)) Tj ET
-0.35 0.35 0.35 RG 0.6 w 60.00 318.19 m 65.00 318.19 l S
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 73.00 315.19 Tm ([ ] Cotisation ) Tj ET
-0 0 0 rg BT /F2 10.00 Tf 1 0 0 1 131.36 315.19 Tm (CCISM) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 163.58 315.19 Tm ( selon le chiffre d'affaires) Tj ET
-0.35 0.35 0.35 RG 0.6 w 60.00 302.79 m 65.00 302.79 l S
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 73.00 299.79 Tm ([ ] ) Tj ET
-0 0 0 rg BT /F2 10.00 Tf 1 0 0 1 84.12 299.79 Tm (Assurance) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 135.25 299.79 Tm ( responsabilit\351 civile professionnelle) Tj ET
-0.35 0.35 0.35 RG 0.6 w 60.00 287.39 m 65.00 287.39 l S
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 73.00 284.39 Tm ([ ] Taux d') Tj ET
-0 0 0 rg BT /F2 10.00 Tf 1 0 0 1 116.60 284.39 Tm (imp\364t sur les b\351n\351fices) Tj ET
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 227.75 284.39 Tm ( applicable en Polyn\351sie fran\347aise) Tj ET
-0.35 0.35 0.35 RG 0.6 w 60.00 271.99 m 65.00 271.99 l S
-0 0 0 rg BT /F1 10.00 Tf 1 0 0 1 73.00 268.99 Tm ([ ] Prix r\351el des outils de d\351veloppement et d'h\351bergement sur douze mois) Tj ET
-0 0 0 rg BT /F1 9.20 Tf 1 0 0 1 71.00 253.59 Tm (Les trois premiers exercices ne comportent ) Tj ET
-0 0 0 rg BT /F2 9.20 Tf 1 0 0 1 249.43 253.59 Tm (aucun investissement mat\351riel) Tj ET
-0 0 0 rg BT /F1 9.20 Tf 1 0 0 1 383.40 253.59 Tm ( : le mod\350le ne n\351cessite ni stock,) Tj ET
-0 0 0 rg BT /F1 9.20 Tf 1 0 0 1 71.00 240.99 Tm (ni machine, ni local. C'est ce qui explique la marge, et c'est aussi ce qui limite le besoin de financement \340 la) Tj ET
-0 0 0 rg BT /F1 9.20 Tf 1 0 0 1 71.00 228.39 Tm (constitution du capital.) Tj ET
-0.15 0.31 0.44 RG 2 w 59.00 263.59 m 59.00 217.79 l S
-endstream
+<<
+/PageMode /UseNone /Pages 10 0 R /Type /Catalog
+>>
 endobj
 9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+<<
+/Author (KaiWeb Marketing) /CreationDate (D:20261204003432+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261204003432+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Pr\351visionnel 3 ans \204 KaiWeb Marketing) /Trapped /False
+>>
+endobj
+10 0 obj
+<<
+/Count 2 /Kids [ 6 0 R 7 0 R ] /Type /Pages
+>>
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3770
+>>
+stream
+Gau`X>BeOe&q801W0]Mtfc[*Yer=bE!J4IA9ct)gB(qh..!?toYpGG`!VY,`<QgP:`Kta@$o!Vb[FJVi];f&bEPTT/Nr&ct!Ush*ceg_?0UUXH,:ikZ$Q)T5r]3n$%"-6pTl>/3&l.ZD!H^Q4H[<J1bq>CFir'E*ZTR,hI$cJCo\WODLV/>a./QpYEH2RKN;9^%DRf!p`-Ik"M4=['.*8N`#FWtFR$Do?7UMY-`GHrQg!"dMP:nWcQ&'/u]:<#tDg.;0dCf[\ou-=??peb7,1cJjbN>K`_;MP/$gqsU/B1'>GfXTS8K3N'ae-?,huk;Mk)b["Y<!*:Sj_$OIY\BC>qoAjBq0hR-F7DKQ2(VmgI_!]Rl'9d+!PRnZV)Abh%>>B_Fff`kDQI2^rOJK`udSoE0k0pW$&pWgK2d#b!M]9<BC/O&/0=?i@^&XBAl@#/iDj:m31^9XX&\ZH3(@Zr1?A5P)C1E"VrB;fb=0u3D\[%nR97FRM8UsjGH*rI%%r.R`9RA?_rFFe,N[d\Tqr+Vg\8NBlGN6L<Jski,2a->/!C6@'pgQ93I]^=k\SRiUceT>'reCm2W<Mj:d@BGT%BCr;rilA6o7nME%.sE#U+qdgTdibHuXfis]O>4tR/1l*/7"""^ad'/B9>?hnQ.1L:%H,Z,(*5_K.JGRQ7f0]!+QHcNZECY[BVg!8@P?@A3R^#=u7*f]-)1`=",3#ZRODKC`>iVf3$56r*M_$X4b"G+U@=.d0PWH;FsRNIl,r/2QB,`W/GFmNk+B=LR/NM$OUH=DRLT`HckT(!cu$rAFJH&cr&SZP\*cL1la4sL1EMPl":OPuW.pcI]nR,&3qZ$B`#+a3Ch0g?%i0mQ;P@Mde-;L`8_.KHqO</'5`4rA%^[8p>UIVN`_%P8"q's.Q`Pif6O5^rS#Q=A3-ii4[bU'uHtVkH2GY^G%3Hf9YiL,Rt1qOEl1SQNrIZglH"9O25/#"(PXQj9=ea-#cK1qbnq<T\9FoA)rQ[X%rMTe9QC@gI'<O!R5"8q-2/$/JmWW6ed>n&%g;_[?n=X>]o2A->Wgk33pVI1I-V+3#clb\@XiE:p_,NZ2j>ED'!Wf!LcbcS>-;%F4cXc?g,<M">$!Gu/K5oJjm=c#dC(`4<.QaPi3+;3AUu/hs'D@&i:-R,]7'bXIi._!2"BQnZX5cbM[OII_$<5:Mf-ei6+'`-6/LM[1Bf(1+uP\Q:990j[r<A.`D1-)KW^-Jq[ZiGOD'Gnd=@mBC,IJ.),UYpdYb+r.Wigq.%mL-SfTF''ngV%G(Ig@q#HUTn^+_BrBR?kJ$jrK7.0h(LS6\&Na:<"[MJVcYlO8XgWLaW)cA=DCiE.8$gh&`D?NMGWdQ9Um0.E/BaRPk-o<W$0eOH2i:.e+Kcn='Mg'2uNF3`!TPAAnY\_9o0dd5Er$Lbf*h9SM)YI)-_69P4j$eg`BKTRUMHh[tiLnH<@#ZX\j4H&,I7:qWg^QC>0Y)fCbe/?X&0J\fOgBCMQaP2meH:@aoO+S89d,>S/mUan@AA^Khpqf!Z(G?/.d?^%f7U%p?uLKP?mKq(:'+<ipj,H&+7uM)'Vb$X"@4X6!EbMFA:6cq?/poW$.:Wf])K5g"H!?s1o]--L4r%p3eRC?Be/^l0V>:$ZnhV>4"aeHUk(OK:4Tolh;88-r&+\;f%1_r6L$`<;4q05/Zr>[C,on9P5h=OfImNu+"H'=^pVTAGRbI<bd@FJ2&2Zb.A^h_K5<p&$??ZU1"4K)F#/BOX]T`P((2j5)/-'oWA=gK-`0VfZQgGXRD/]Ke7pi/`LfRMWS[i#(L?@l)L;_Sp**%RLuH1mta1heLYRS)8HY"F!1*"?-8l6nhmjKS/BL)uL6k\1SAlC6oH--LOH@)MOX_H,p-[)`E>a"n(%QO.4%6Zu&Qhl_BrO.H'+f!H>KE@IjkRPW]im5&fCHd:h!Z]&qu/R:36uDi,KQbAXXZj]o^jk1C`WRt>jc%O\"S:Y4m_)BT5,e!4G4;;4cX-GE\"nLU5rERB2STqQ4Bd%S,-S:ZcV$#i!o0-?,W`950e\K)T,?Td%2d*T9_*!SUAV/`,E)Yh>9*ej>2@+40bT/:TY_'fkb*TuK_jI5MlX>WT"]-1q<m[&?K0t#GV^iks&WOso]H632H7IGCApm`G.o\h3kCgMAC&PDdbj.,Kg7IFBJh,bM]"iSMg(1En>:5^mVaP;-8qqSL3+cUYH)R_R0pSe)Si3*l6No.*ikGSOpp$TAF>(<.sPc)jU72.+18iDCgLmW+"W3,'OJ\G1ScTk"f]!h,ujbL-tkEUd%Z]CWSbN8^Dm^9(>EBEmLbtrQ7o"bS;O!7u6n/_^SJdFLo8al7kq`J.8Ms*'j=0G[^1i3`RjjQAMcaBd.UVO)R)iauC['';u)!#s6I:C].QJQ&9?8_?!Fd@&hfR`sI0EQVhruR,LY0e8KfKFO)cI3u_X1lXGo694f%8E=eFgH*U9b0^D0\#`&"R+LLjk5)*3*=I@9AU8Sbm8BPNYU@dSW3VCOh+"72Y(<_jo6%e7e;*SH35lu]?Y2LhTL1$XgZZW->U<D403UHk[%$9."3lJj5N_,qSDZ^?/;pcKH>'9SpubUg1NKjJ(5OEPJ+K9D?U4^ggC8<%^gI$^[GW,5\Fkth?BZ>>8o4#[oTokU`M&a=rgQjkGW'M*hoG1FY%$"Wji#>Dc4dckjCG;#@)o;F`RU*]g?31%3Y._V;E-*?mKt61`QdLTl0oo]"tNkWLNb4AoSUDb=JO+2ok@OhDQn@"sY6QNdsUjjofc_YP-d183!Pnbq;!sa,_%[)t"$'XVjLQDHuZ*\o'EEM#KrtgsFLT,![.:kN4@KQPA%/hO9i6po$:c-+)[VKjWCmN#P-2?C2U?US#!"]f,Z*fUd:u6\1"Ri2^J5Xf&iDWG8bMT"!C^=P]Y,0dP_Y@=oakNlA^:7470`#.2)RMU-+^%XiB*a]CI8GZ(_#<DtNIR^]X8WUOt!LHH_W?%pcU30!(LEirTQ?`5kMe_Lfj,Xb9d\ej2^c!4im6lCuhWgu4tOAl#P[+^;*e(6Bundh(s79!ePcFQ(+84NauoqBE?r+m_O]PL2D>LBM^$W=la[U(`\cC1`[`p!1m>HXi?N0BU[n(s#^E\r%JT;ZrG0Aia``p-Y,rqHE0VpXV,lV[ESmk2IjiV`ctNQqCNgXs`b_nSV,?IWA]N/-3T!\A51O*d/^7(^drU=hrWBW)4p^/&9N?P0BnSlLPqh.Ei/rEk*?O3T"RR/O7(?`f;]Sa(>XHmh2%%"IpF)+8$n%8IoomGFG^6"LJXs$V1NZZXep)3-a1$SO=n^r&W.)m/,`<?.>Qn1cWdODft;#<F1D_DFP<O/d)t1lHP_%S(KF*QIsV9q&s9]AjPo7`Ph*4trab)Wpdbk<NIF8([$ZpgHJ]5dAXOQWj2h4$gJ)eH;^5,I@,<Lh5;HpT^AM6fa,[L"-80Kk5Tt;cp_PI.)Tik^:+tjC=T@?r/s:.!(3>jO=EHVjOiS+lTC&*ZS[TC\+dA<iM2+M%sp/1oYb(>rRO$>a8nYKBdc$%Y]16ZQ*mJ,iDKeXk2kjOj:5!#X'=Z:=Pu?(&_n;;Wf!R.Z@t`O_TNJIQ[]X/TjRR&h'l+X%,tKnO&S?X@AXM:G!DJq$tf=Zn/"FC!(?Zc*CpRU6^6;_P>d(<K]7R1R2pA9f?YL*l4e7@N8(aL"]KscfiYZG1*D`SFh_5kY0'g9N2d_CbEn8ot))@`)_Ha*3]Bq,$c99UnFfOGDT_0Mr.=gjSpkm>As~>endstream
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2834
+>>
+stream
+Gau0E93^.A(>\R4mUeZ34`3\a9?O?kN1$@E&iVf+ZX?^fZDk3;;+V7c?U*_>A6['n37&*@[T'82pO,f%*4#,#R(l3^o^e$uSNGoB1n0]h><^:aBehdGEahLC$E\i6ipOPB47UCPkil`fi!E.+h05t$pLA5LCD;Lu8@+7Ms!-%^nrBk@onTVK^7\]^%B6FH]tdc#Xbo6-.=!1Zh$u#J`HUR\_;0He/<SUk--<RNd18)29X>gDWSYdKk?;k=5?YN2$V]j1p_="9Q&Rh9_Z4bjfS<s?qjk.$][1\%P%04&-jUf]I3lq=7dQCak8qU.EM./tWs,&#8kS2Cabjt!h^8/$VM2$iq;,f$T'b[1;Nk$+[:UGK>,A57$8s6MXVZ;kUk_Fi1bY)jXAEl\QY+U6Ofc91&_>/5G*AIh]'"R2aSBm"i*MSX??s=ur@Q@cin3:pVkWul1tDO)CJg6%XkDAQo8S"k#P?fm9T%UfP<e0)ClRLqN[&YKABK4+"L6F8=t3RO)jE2dilST2`<<V#N&\ppp7,O=T_$gibGR+LJRZfiT5;[\@P@A53?-qO/?>LJ[^%X2ZRIPn:U6o@%?#+mMIUPY.q:H%U13<O+f,9N[A[imfVYg;3K2Zh14XbAr]<85W,g_8<:<rt+fgk,dR]B.j\8A98LqB8osT.DPr)oHF!ZTX7kH2JmmT_W?tlV`Bh4[#W+=G!!Cu\sCFf/RB>8*RZJVs9UdmtAlc$"_6Cg=iELTWfYf2W>RYT)*E-aO<Z[Z>PT3kCXf2!3)p@2lYS%pN/T74HJ0Vb\0f<Z^/EC285BG8fq4S&rp7$6d=A4<%m;)E=2J?JopOrFuNq/HP67kQDl\p5cTeX/g$BK7%-Z,](>`IT!*%R*6=n7+AE`VLe^/9'rVmS?TnhN0SonRPYh-`]GbF+rkQX+_.-hhp1=qNEi*FKB0;d"iVK`7Sog7QNU@f9:h\Wh8sT2tGoCJ+T%lIM8\sWb7Xu*5oXF@q<25ZHjR[[6QIkeKb(MSj!jRVV`I`XiG"p9jq?7ZmkX(;CKYa%V^bV(O)k.[m.NApD\3q@m[feC->rdeo>"Fs4TlEan_\EFU)[UW_s3RNf!!>eoh/EbRWB^_@'^"s4i:p:?2_jClYSm,MR[f%?pcdE,F?&;)1d$3g&S72t1<$q?F&gZI'a()sqp:pW>gj't$TS?ir[)m]u\#Mr(]!LrC3pN,&sVL#2OW#&jdNPQ3WbhTNpO@3)Sb46Clpk*i/IEPNRgeR`#C`u4IE'jT<1=mjWG+INPm/I0Gk+qE,Z*<-3B5OS\VJ/B'uC*4mIE?j4gNk&aaZ_A%\0JBj8A.2HiFR`m@H941sqf?br1O3BHS@(:dY#g5[k'D[BH8PtO&G6:QokMhr@W0UuYL%JH^5j7PNPBf^#bnh!!4Kf(F#99S\PWd)\%&r[bJc^-i3WiJAn"bk-l(8r`Wf;&lPn!4bBfMXJP7iXZS`#U-D1:W4hO2+X$t34HdH?O7ESkY/t/6sM`f\!gsFqaU'(o1\Sd^uWm!6sp&Z.4=2!%#WF9S3.AA!'B[5N[S&Za5?P%'Vf)>nN+lT+C=J"tCT(?D"`_B_V`rPaHfWjIrFO9E;3csH-':uoo1m\0c<MEYMY@>j>6h+_7HQbSoZT1L<_lrC+8a<0.RgBQK#b=fM)XXCH'r5E)b&(K=JT[,TSj7t/)]!%+8N.V@WkR!oRFuO*?Q.ef^m$!_6FRI2XHV8q:3EWX4/R1nF%iMt?,O/#o<XaKIi(jsAi(OcZilp+jq*H?Z0B;)f@T&@)3(iproM,>lcD"i%ON98-<EE=:6*^:[J:W%G<`N=L;2KL?f9j4U[N)qs/4p@1iaF_771",*M7J:(R[jpW@4UE]Au9"EdSZTeU&?e]TM<n-Z@DUO6dUp"8)'uS<"!eOK7iC#J7$rf:^C%08#B>bi`:1&F3@7$AKmQc!+\Sji`Cn5o"J%!-GEl.,fZrO&pdTM&s>OmAFg-7ng0`)/MgRD;?UgmW=n:2o!sXj]P_.,).UD]O%Rd#4On^8)nmKE=@9jPHisLb!_"]`WsXKF7@bS9Fs_&n%XZ6B9EeIcsdk'\J3PfiKe7_n3%kO+?uJ>354PX\E$lB*L`Df*A^5tF-im037*B,*/L"m+M]NT4dC\lhj(ph!)PQK';1(la;"g(=tL/_;*Np%+4b@3i/eR-as5OE1T/USa%e<?h8<dGJqoRaGG)0/,9Tj5W?^?ApYA'oFND8Di8TpFa.HtZSe(!#f2k5(nSdFu1V0/_?/-EN0>88&-&4j'q<l<2p>oekWl%j,p$-O\KsqO/pK;ij9?,5>[u0PFFelT?V^AZ,N*m[0eMqmO*.9,YO>ZUTESFAM]oS3j<uk(Ym>(T=c1pGMJc<EhdWq_T^<=Z&l*gQXR!*XrEHAO'OHq>e7b/msC-Jg0>FNm_dD6DUg[9MSqAhWc-p#peB*+T@='6qOU=o8h>G@G+1m)6"F]YL*o16@AgtUg>YL@kGRRal'`rMBi\(JmT*=^QRXBFgo]?F]'_C'-Se##S1bri*oDWbsBngbE0!.89W)"$4XI>:tS8j2n57.3UDi)]u+h4Bs(TsAKK#WhMSi.:@Ra_E!N-`#KWa2hLBs-%Pd)YC-%/H68jTu1s?41mZJ"$_ZM`2lTKCc4&]Q->Jo1s&6j,oena0^]Lba+19RI9n`:YX.ADTS1b)oggE'VH3TJ5JSo=^EnL0]R?u\c)[7;@:)tZIgl-W-;^GI1uHb+&ZJ33K;WXM:(q>\O*>O?qLQ7``Ws0],[:0Z%AZqs@&btg$&d\4NQj%FFfobf5GPsWD%OR&R!=\"3\3unM9Srp'W^HYs)U(N=o~>endstream
 endobj
 xref
-0 10
+0 13
 0000000000 65535 f 
-0000000015 00000 n 
-0000000064 00000 n 
-0000000127 00000 n 
-0000000224 00000 n 
-0000000326 00000 n 
-0000000421 00000 n 
-0000017101 00000 n 
-0000017253 00000 n 
-0000027055 00000 n 
+0000000061 00000 n 
+0000000122 00000 n 
+0000000229 00000 n 
+0000000338 00000 n 
+0000000446 00000 n 
+0000000556 00000 n 
+0000000761 00000 n 
+0000000966 00000 n 
+0000001035 00000 n 
+0000001348 00000 n 
+0000001414 00000 n 
+0000005276 00000 n 
 trailer
-<< /Size 10 /Root 1 0 R >>
+<<
+/ID 
+[<f24c314d2dc62ed40e081e0595462f54><f24c314d2dc62ed40e081e0595462f54>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 9 0 R
+/Root 8 0 R
+/Size 13
+>>
 startxref
-27207
+8202
 %%EOF

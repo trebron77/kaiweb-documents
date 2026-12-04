@@ -62,11 +62,10 @@ La Polynésie française n'a pas de ligne sur la grille tarifaire de Meta : elle
 Meta ne facture que les messages **livrés**. S'y ajoutent deux gratuités : **1 000 messages de service
 par mois** et par numéro, et les messages dans une fenêtre publicitaire « Click to WhatsApp ».
 
-**Le levier à exploiter :** un message utilitaire coûte huit fois moins qu'un message marketing. Le
-modèle `demande_avis` est aujourd'hui classé en marketing ; une demande d'avis consécutive à une visite
-relève du suivi de visite et pourrait être déposée en utilitaire. Sur 1 000 demandes par mois, l'écart
-représente **5 200 XPF mensuels**. Le risque est nul : si Meta reclassifie, le tarif marketing
-s'applique, sans pénalité.
+**Le levier à exploiter :** un message utilitaire coûte huit fois moins qu'un message marketing. Une
+demande d'avis consécutive à une visite relève du suivi de visite : le modèle `demande_avis_suivi` a été
+déposé en utilitaire et **approuvé le 30 novembre 2026**. Sur 1 000 demandes par mois, l'écart représente
+**5 200 XPF mensuels**. Le risque est nul : si Meta reclassifie, le tarif marketing s'applique, sans pénalité.
 
 ## Le chiffre qui compte : le point mort
 
