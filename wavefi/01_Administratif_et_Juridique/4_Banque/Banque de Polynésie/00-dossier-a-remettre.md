@@ -27,7 +27,7 @@ dupliqués par banque** : une seule version, tenue à jour ici.
 |---|---|
 | `../Documents_ouverture_compte.pdf` | liste générale des pièces, en trois phases |
 | `../2026-11-24-presentation-entreprise-banque.pdf` | présentation de l'entreprise (business plan court) |
-| `../2026-11-25-previsionnel-3-ans.pdf` | prévisionnel sur trois exercices |
+| `../2026-12-03-previsionnel-3-ans.pdf` | prévisionnel sur trois exercices |
 
 ## Points d'attention
 

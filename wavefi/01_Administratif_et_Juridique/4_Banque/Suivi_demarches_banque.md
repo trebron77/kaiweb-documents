@@ -38,7 +38,7 @@ Pièces transmises le 26/11 :
 3. Fiche de renseignement détaillée
 4. Pièce d'identité (CNI)
 5. Attestation d'hébergement (SRTM)
-6. Prévisionnel 3 ans (`2026-11-25-previsionnel-3-ans.pdf`)
+6. Prévisionnel 3 ans (`2026-12-03-previsionnel-3-ans.pdf`)
 7. Présentation de l'entreprise
 8. Lettre de demande d'ouverture de compte pour société en formation
 
