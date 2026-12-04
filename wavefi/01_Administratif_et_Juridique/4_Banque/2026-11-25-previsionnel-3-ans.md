@@ -17,6 +17,7 @@
 | Messages WhatsApp par client | 250 à 300 par mois, **5,97 XPF l'unité** (tarif Meta vérifié) |
 | Frais du prestataire de paiement | 4 % des encaissements |
 | Prestations d'intégration | **non anticipées sur l'exercice 1** |
+| Frais bancaires | **84 200 XPF/an** (4 600/mois + revue annuelle 29 000 — grille BDP du 3/12) |
 
 Le rythme retenu correspond à environ un nouveau client par trimestre la première année, puis deux
 par trimestre. C'est le rythme de la prospection en cours, pas une ambition.
@@ -36,12 +37,13 @@ par trimestre. C'est le rythme de la prospection en cours, pas une ambition.
 | Comptabilité | 150 000 | 180 000 | 220 000 |
 | Assurance professionnelle | 60 000 | 70 000 | 80 000 |
 | Cotisation CCISM | 30 000 | 40 000 | 60 000 |
+| **Frais bancaires** | **84 200** | **84 200** | **84 200** |
 | Déplacements et prospection | 40 000 | 60 000 | 80 000 |
-| **Charges d'exploitation** | **459 600** | **834 933** | **1 340 466** |
-| **Résultat avant rémunération** | **425 760** | **3 333 387** | **6 996 174** |
+| **Charges d'exploitation** | **543 800** | **919 133** | **1 424 666** |
+| **Résultat avant rémunération** | **341 560** | **3 249 187** | **6 911 974** |
 | Rémunération du dirigeant | 300 000 | 900 000 | 2 000 000 |
-| **Résultat avant impôt** | **125 760** | **2 433 387** | **4 996 174** |
-| Marge | 14 % | 58 % | 60 % |
+| **Résultat avant impôt** | **41 560** | **2 349 187** | **4 911 974** |
+| Marge | 5 % | 56 % | 59 % |
 
 *L'impôt sur les bénéfices n'est pas calculé : le régime applicable sera arrêté avec le comptable
 après immatriculation. Les montants ci-dessus sont des résultats avant impôt.*
@@ -70,13 +72,19 @@ s'applique, sans pénalité.
 
 | Élément | Valeur |
 |---|---|
-| Charges fixes mensuelles, rémunération incluse (exercice 1) | **54 350 XPF** |
-| Couvert par | **2 abonnements Pro** |
-| ou par | **1 seul abonnement Business** |
+| Charges fixes (hors WhatsApp et frais de paiement, variables) | 29 350 XPF |
+| Rémunération du dirigeant | 25 000 XPF |
+| **Frais bancaires** *(4 600/mois + 29 000 de revue annuelle)* | **7 016 XPF** |
+| **Total des points fixes** | **61 366 XPF/mois** |
+| Couvert par | **3 abonnements Pro** |
+| ou par | **2 Pro + 1 Starter** *(61 238 XPF)* |
 
-Autrement dit : **l'exploitation devient bénéficiaire dès deux clients Pro**, ou dès un client
-Business. Le risque de perte structurelle est donc très faible — la seule vraie incertitude porte sur
-le rythme d'acquisition, pas sur la rentabilité unitaire.
+Un client Pro rapporte **25 824 XPF nets** après les 4 % du prestataire de paiement. Il en faut donc
+**2,4** pour couvrir les points fixes : trois clients Pro, et non deux.
+
+Autrement dit : **l'exploitation devient bénéficiaire dès le troisième client Pro.** Le risque de perte
+structurelle reste faible — la seule vraie incertitude porte sur le rythme d'acquisition, pas sur la
+rentabilité unitaire.
 
 ## Ce qui n'est pas compté, et qui pourrait améliorer l'ensemble
 
