@@ -38,7 +38,7 @@ Pièces transmises le 26/11 :
 3. Fiche de renseignement détaillée
 4. Pièce d'identité (CNI)
 5. Attestation d'hébergement (SRTM)
-6. Prévisionnel 3 ans (`2026-12-03-previsionnel-3-ans.pdf`)
+6. Prévisionnel 3 ans (`../1_Dossier_remis/2026-12-03-previsionnel-3-ans.pdf`)
 7. Présentation de l'entreprise
 8. Lettre de demande d'ouverture de compte pour société en formation
 
@@ -77,4 +77,4 @@ banque peut refuser ; la réponse de la BDP sur ce point est attendue.
 - `Correspondance_2026-11/2026-11-26_BanqueDeTahiti_demande.pdf`
 - `Correspondance_2026-11/2026-11-26_Socredo_demande.pdf`
 
-Voir aussi : `Comparatif_banques_PF.md` et `Documents_ouverture_compte.md`.
+Voir aussi : `Comparatif_banques_PF.md` et `../1_Dossier_remis/Documents_ouverture_compte.md`.

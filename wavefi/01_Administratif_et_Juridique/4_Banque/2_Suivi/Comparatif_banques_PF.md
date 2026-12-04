@@ -64,7 +64,7 @@ le même jour, et demander les trois éléments ci-dessus par écrit.
 - **BCI** (Banque Calédonienne d'Investissement) : pas d'agence en Polynésie.
   Reste la banque d'origine des fonds (compte joint), pas celle de la société.
 - Un **compte de dépôt du capital** peut être ouvert sur projet de statuts ;
-  demander le certificat de dépôt le jour même (voir `Documents_ouverture_compte.md`).
+  demander le certificat de dépôt le jour même (voir `../1_Dossier_remis/Documents_ouverture_compte.md`).
 
 ---
 

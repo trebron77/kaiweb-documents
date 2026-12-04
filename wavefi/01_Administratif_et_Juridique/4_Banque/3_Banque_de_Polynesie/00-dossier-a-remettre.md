@@ -14,9 +14,9 @@
 | 4 | **Questionnaire sanctions (Embargo)** | ✅ réponses prêtes | `2026-11-25-questionnaire-sanctions-reponses.pdf` |
 | 5 | Projet de statuts signés | ✅ fait | `1_Statuts_SASU/Statuts-SASU-KaiWeb-Marketing.docx` |
 | 6 | PV de nomination du président | à vérifier signé | `1_Statuts_SASU/` |
-| 7 | **Prévisionnel d'activité sur 3 ans** | ✅ fait | `2026-11-25-previsionnel-3-ans.pdf` |
+| 7 | **Prévisionnel d'activité sur 3 ans** | ✅ fait | `../1_Dossier_remis/2026-12-03-previsionnel-3-ans.pdf` |
 | 8 | Lettre de demande d'ouverture | ✅ prête, à dater et signer | `2026-11-25-lettre-demande-ouverture-compte.pdf` |
-| 9 | « Petit business plan » présentant l'activité | ✅ fait | `2026-11-24-presentation-entreprise-banque.pdf` |
+| 9 | « Petit business plan » présentant l'activité | ✅ fait | `../1_Dossier_remis/2026-11-24-presentation-entreprise-banque.pdf` |
 
 ## Les documents de référence, communs aux trois banques
 
@@ -25,9 +25,9 @@ dupliqués par banque** : une seule version, tenue à jour ici.
 
 | Document | Usage |
 |---|---|
-| `../Documents_ouverture_compte.pdf` | liste générale des pièces, en trois phases |
-| `../2026-11-24-presentation-entreprise-banque.pdf` | présentation de l'entreprise (business plan court) |
-| `../2026-12-03-previsionnel-3-ans.pdf` | prévisionnel sur trois exercices |
+| `../1_Dossier_remis/Documents_ouverture_compte.pdf` | liste générale des pièces, en trois phases |
+| `../1_Dossier_remis/2026-11-24-presentation-entreprise-banque.pdf` | présentation de l'entreprise (business plan court) |
+| `../1_Dossier_remis/2026-12-03-previsionnel-3-ans.pdf` | prévisionnel sur trois exercices |
 
 ## Points d'attention
 

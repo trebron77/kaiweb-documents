@@ -2,9 +2,9 @@
 
 | Fichier | C'est quoi |
 |---|---|
-| `2026-11-25-previsionnel-3-ans-v1.pdf` | **La version remise aux banques** le 26 et 30 novembre. Marge 14 %, pas de ligne de frais bancaires. **Ne pas supprimer** : c'est le document que la BDP et la Banque de Tahiti ont entre les mains |
-| `2026-12-03-previsionnel-3-ans.pdf` | **La version corrigée.** Frais bancaires réels (84 200 F/an), marge 5 %, point mort à 3 clients Pro, hypothèse explicite sur le compte personnel |
-| `2026-12-03-previsionnel-3-ans.md` | La source, modifiable — le PDF en est dérivé |
+| `../1_Dossier_remis/2026-11-25-previsionnel-3-ans-v1.pdf` | **La version remise aux banques** le 26 et 30 novembre. Marge 14 %, pas de ligne de frais bancaires. **Ne pas supprimer** : c'est le document que la BDP et la Banque de Tahiti ont entre les mains |
+| `../1_Dossier_remis/2026-12-03-previsionnel-3-ans.pdf` | **La version corrigée.** Frais bancaires réels (84 200 F/an), marge 5 %, point mort à 3 clients Pro, hypothèse explicite sur le compte personnel |
+| `../1_Dossier_remis/2026-12-03-previsionnel-3-ans.md` | La source, modifiable — le PDF en est dérivé |
 
 ## Pourquoi deux versions
 

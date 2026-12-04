@@ -44,7 +44,7 @@ Chez un domiciliataire agréé (Papeete Coworking) :
 ## Ordre des opérations
 
 1. **Compte de dépôt** → verser **100 000 FCFP** → obtenir l'attestation
-   (voir `4_Banque/Documents_ouverture_compte.md`)
+   (voir `4_Banque/1_Dossier_remis/Documents_ouverture_compte.md`)
 2. Compléter et **signer** les statuts (l'article 6 se remplit avec la banque)
 3. **Enregistrer les statuts à la DAF** — dans le mois suivant la signature
 4. **Annonce légale** à l'imprimerie officielle (7 147 FCFP) → facture + attestation
