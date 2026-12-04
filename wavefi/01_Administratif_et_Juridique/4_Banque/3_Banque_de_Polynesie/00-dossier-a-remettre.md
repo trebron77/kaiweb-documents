@@ -12,7 +12,7 @@
 | 2 | Justificatif de domicile de moins de 3 mois | à joindre | *(personnel)* |
 | 3 | **Fiche de renseignement détaillée** | à remplir | formulaire bancaire |
 | 4 | **Questionnaire sanctions (Embargo)** | ✅ réponses prêtes | `2026-11-25-questionnaire-sanctions-reponses.pdf` |
-| 5 | Projet de statuts signés | ✅ fait | `1_Statuts_SASU/Statuts-SASU-KaiWeb-Marketing.docx` |
+| 5 | Projet de statuts signés | ✅ fait | `../../1_Statuts_SASU/Statuts-SASU-KaiWeb-Marketing.docx` |
 | 6 | PV de nomination du président | à vérifier signé | `1_Statuts_SASU/` |
 | 7 | **Prévisionnel d'activité sur 3 ans** | ✅ fait | `../1_Dossier_remis/2026-12-03-previsionnel-3-ans.pdf` |
 | 8 | Lettre de demande d'ouverture | ✅ prête, à dater et signer | `2026-11-25-lettre-demande-ouverture-compte.pdf` |

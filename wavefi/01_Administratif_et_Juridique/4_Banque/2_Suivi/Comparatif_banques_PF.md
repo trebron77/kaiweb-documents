@@ -70,7 +70,7 @@ le même jour, et demander les trois éléments ci-dessus par écrit.
 
 ## ⚠️ Vérification du 30/11/2026 — grille officielle Banque de Tahiti 2026
 
-La grille **professionnels 2026** de la BT (reçue par mail de Mme DUPONT, `2026-PROS VF.pdf`) contient un
+La grille **professionnels 2026** de la BT (reçue par mail de Mme DUPONT, `../4_Banque_de_Tahiti/2026-grille-tarifaire-professionnels.pdf`) contient un
 poste que notre estimation du 24/11 n'avait pas : la **commission de revue annuelle**.
 
 | Poste (pro) | Tarif BT 2026 |
