@@ -48,3 +48,12 @@ extraits et lus sans être exécutés.
 
 Lire le `SESSION_SUIVANTE.md` du projet concerné :
 [WaveFi](wavefi/ops/SESSION_SUIVANTE.md) · [FenuaFact](fenuafact/ops/SESSION_SUIVANTE.md).
+
+## 2026-12-05 — Étude du SaaS de prospection B2B
+
+- Positionnement retenu pour l'étude : vertical BTP/artisans, puis agences/installateurs.
+- Trois documents produits dans `wavefi/03_Commercial_et_Prospection/etude-saas-prospection/` :
+  modèle de coûts/marge, guide d'entretiens (5 artisans + 2 agences), grille tarifaire testable.
+- Modèle : abonnement + crédits, pas d'illimité. Scénario de base : 74-79 % de marge de
+  contribution ; 59-67 % si le support double.
+- Prochaine étape : 7 entretiens, 3 pilotes payants, puis décision go/no-go avant l'interface.

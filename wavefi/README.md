@@ -94,6 +94,7 @@ suivent pas la numérotation pour rester compatibles avec les automatisations ex
 | Envoyer un one-pager à un prospect | `03_Commercial_et_Prospection/6_One_Pagers_et_Supports/` |
 | Préparer un appel grand compte (PAP…) | `03_Commercial_et_Prospection/8_Grands_Comptes/` |
 | Connaître les tarifs | `03_Commercial_et_Prospection/7_Offre_et_Tarifs/` |
+| Étudier le SaaS de prospection B2B | `03_Commercial_et_Prospection/etude-saas-prospection/` |
 | Reprendre un message de relance | `03_Commercial_et_Prospection/2_Pitchs_et_Scripts/` |
 | Relancer l'avocat / la domiciliation | `01_Administratif_et_Juridique/2_Avocat/`, `.../3_Domiciliation/` |
 | Publier les pages légales du site | `01_Administratif_et_Juridique/7_Documents_Legaux_SaaS/C_Versions_HTML_Site_Web/` |
