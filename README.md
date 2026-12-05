@@ -9,7 +9,6 @@ Il ne contient **aucun code applicatif** — celui-ci vit dans trois dépôts s�
 |---|---|
 | `wavefi/` | Projet **WaveFi** — administratif, produit, commercial, finance, marketing, ops |
 | `fenuafact/` | Projet **FenuaFact** — produit, ops, marketing, pages légales |
-| `outils/` | Sauvegarde Git du dépôt d'outils (agents, carrousels, skill) |
 | `JOURNAL.md` | Journal daté des sessions |
 
 ### Les points d'entrée utiles
@@ -32,7 +31,7 @@ Il ne contient **aucun code applicatif** — celui-ci vit dans trois dépôts s�
 |---|---|
 | `trebron77/kaiweb-documents` | **ce dépôt** — les documents |
 | `trebron77/wavefi-marketing-cloud` | code de l'application WaveFi |
-| `trebron77/kaiweb-outils` *(à créer)* | outils : agents, carrousels, skill |
+| `trebron77/kaiweb-outils` | outils : agents, carrousels, skill |
 | *(vitrine)* | code du site `wavefi.tech` |
 | *(FenuaFact)* | code de l'application FenuaFact |
 

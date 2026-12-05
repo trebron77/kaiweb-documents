@@ -34,13 +34,12 @@ extraits et lus sans être exécutés.
 | Brief de marque FenuaFact | [`fenuafact/brand.md`](fenuafact/brand.md) |
 | Carrousel WaveFi + légende | [`wavefi/05_Marketing…/carrousels/2026-12-05-wifi-qui-raconte/`](wavefi/05_Marketing_et_Communication/2_Reseaux_Sociaux/carrousels/2026-12-05-wifi-qui-raconte/) |
 | Carrousel FenuaFact + légende | [`fenuafact/marketing/carrousels/2026-12-05-devis-whatsapp/`](fenuafact/marketing/carrousels/2026-12-05-devis-whatsapp/) |
-| Sauvegarde du dépôt outils (bundle) | [`outils/`](outils/README.md) |
+| Dépôt d'outils dédié | `github.com/trebron77/kaiweb-outils` (commit `af8d87c`) |
 
 ### État
 
 - Documents commités et poussés : `600c1b3`.
-- Outils : dépôt local `outils-kaiweb`, commit `bf19168`, bundle publié dans `outils/`.
-  Dépôt GitHub dédié non encore créé (clé `outils_push` prête).
+- Outils : dépôt `outils-kaiweb` poussé sur `trebron77/kaiweb-outils` (commit `af8d87c`), clé de déploiement `outils_push`.
 - **Aucune publication** : les carrousels sont des brouillons soumis à validation.
 - Point ouvert : le téléphone de WaveFi diverge entre le README (`87 70 01 79`) et la page
   Facebook (`87 07 70 19`).
