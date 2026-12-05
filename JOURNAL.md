@@ -27,20 +27,20 @@ extraits et lus sans être exécutés.
 
 | Élément | Emplacement |
 |---|---|
-| Six prompts consolidés + matrice | [`agents/README.md`](../agents/README.md) (hors dépôt) |
+| Six prompts consolidés + matrice | `agents/` (dépôt outils, hors dépôt de documents) |
 | Skill DSH de rédaction sociale | `.dsh/skills/social-content` (hors dépôt) |
 | Générateur markdown → PNG, thèmes WaveFi/FenuaFact | `/root/workspace/tools/carousels/` (hors dépôt) |
-| Brief de marque WaveFi | [`wavefi/brand.md`](../wavefi/brand.md) |
-| Brief de marque FenuaFact | [`fenuafact/brand.md`](../fenuafact/brand.md) |
-| Carrousel WaveFi + légende | [`wavefi/05_Marketing…/carrousels/2026-12-05-wifi-qui-raconte/`](../wavefi/05_Marketing_et_Communication/2_Reseaux_Sociaux/carrousels/2026-12-05-wifi-qui-raconte/) |
-| Carrousel FenuaFact + légende | [`fenuafact/marketing/carrousels/2026-12-05-devis-whatsapp/`](../fenuafact/marketing/carrousels/2026-12-05-devis-whatsapp/) |
-| Sauvegarde du dépôt outils (bundle) | [`outils/`](../outils/README.md) |
+| Brief de marque WaveFi | [`wavefi/brand.md`](wavefi/brand.md) |
+| Brief de marque FenuaFact | [`fenuafact/brand.md`](fenuafact/brand.md) |
+| Carrousel WaveFi + légende | [`wavefi/05_Marketing…/carrousels/2026-12-05-wifi-qui-raconte/`](wavefi/05_Marketing_et_Communication/2_Reseaux_Sociaux/carrousels/2026-12-05-wifi-qui-raconte/) |
+| Carrousel FenuaFact + légende | [`fenuafact/marketing/carrousels/2026-12-05-devis-whatsapp/`](fenuafact/marketing/carrousels/2026-12-05-devis-whatsapp/) |
+| Sauvegarde du dépôt outils (bundle) | [`outils/`](outils/README.md) |
 
 ### État
 
 - Documents commités et poussés : `600c1b3`.
 - Outils : dépôt local `outils-kaiweb`, commit `bf19168`, bundle publié dans `outils/`.
-  Dépôt GitHub dédié non encore créé (clé `outils_ push` prête).
+  Dépôt GitHub dédié non encore créé (clé `outils_push` prête).
 - **Aucune publication** : les carrousels sont des brouillons soumis à validation.
 - Point ouvert : le téléphone de WaveFi diverge entre le README (`87 70 01 79`) et la page
   Facebook (`87 07 70 19`).
@@ -48,4 +48,4 @@ extraits et lus sans être exécutés.
 ### Prochaine session
 
 Lire le `SESSION_SUIVANTE.md` du projet concerné :
-[WaveFi](../wavefi/ops/SESSION_SUIVANTE.md) · [FenuaFact](../fenuafact/ops/SESSION_SUIVANTE.md).
+[WaveFi](wavefi/ops/SESSION_SUIVANTE.md) · [FenuaFact](fenuafact/ops/SESSION_SUIVANTE.md).
