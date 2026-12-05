@@ -18,6 +18,7 @@ Il ne contient **aucun code applicatif** — celui-ci vit dans trois dépôts s�
 | **Que faire à la prochaine session WaveFi** | `wavefi/ops/SESSION_SUIVANTE.md` |
 | **Que faire à la prochaine session FenuaFact** | `fenuafact/ops/SESSION_SUIVANTE.md` |
 | Journal des décisions et productions | `JOURNAL.md` |
+| Inventaire des fichiers produits | `INVENTAIRE.md` |
 | Où en est le projet WaveFi | `wavefi/ops/ETAT_DU_PROJET.md` |
 | Où en sont Facebook, Instagram, Messenger | `wavefi/ops/facebook-instagram-etat.md` |
 | Où en est WhatsApp (webhook, tarifs Meta) | `wavefi/ops/meta-whatsapp-etat.md` |
