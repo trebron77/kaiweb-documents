@@ -8,12 +8,17 @@ Il ne contient **aucun code applicatif** — celui-ci vit dans trois dépôts s�
 | Dossier | Contenu |
 |---|---|
 | `wavefi/` | Projet **WaveFi** — administratif, produit, commercial, finance, marketing, ops |
-| `fenuafact/` | Projet **FenuaFact** — produit, ops, pages légales |
+| `fenuafact/` | Projet **FenuaFact** — produit, ops, marketing, pages légales |
+| `outils/` | Sauvegarde Git du dépôt d'outils (agents, carrousels, skill) |
+| `JOURNAL.md` | Journal daté des sessions |
 
-### Les quatre points d'entrée utiles
+### Les points d'entrée utiles
 
 | Besoin | Fichier |
 |---|---|
+| **Que faire à la prochaine session WaveFi** | `wavefi/ops/SESSION_SUIVANTE.md` |
+| **Que faire à la prochaine session FenuaFact** | `fenuafact/ops/SESSION_SUIVANTE.md` |
+| Journal des décisions et productions | `JOURNAL.md` |
 | Où en est le projet WaveFi | `wavefi/ops/ETAT_DU_PROJET.md` |
 | Où en sont Facebook, Instagram, Messenger | `wavefi/ops/facebook-instagram-etat.md` |
 | Où en est WhatsApp (webhook, tarifs Meta) | `wavefi/ops/meta-whatsapp-etat.md` |
@@ -27,6 +32,7 @@ Il ne contient **aucun code applicatif** — celui-ci vit dans trois dépôts s�
 |---|---|
 | `trebron77/kaiweb-documents` | **ce dépôt** — les documents |
 | `trebron77/wavefi-marketing-cloud` | code de l'application WaveFi |
+| `trebron77/kaiweb-outils` *(à créer)* | outils : agents, carrousels, skill |
 | *(vitrine)* | code du site `wavefi.tech` |
 | *(FenuaFact)* | code de l'application FenuaFact |
 

@@ -1,0 +1,51 @@
+# Journal — KaiWeb
+
+> Une entrée par session de travail. Ce journal raconte **ce qui a été décidé et produit**, pas
+> l'état courant (voir les `SESSION_SUIVANTE.md` de chaque projet). Il commence le 5 décembre 2026.
+
+## 2026-12-05 — Agents NAIOM, briefs de marque et premiers carrousels
+
+### Contexte
+
+Norbert a acheté six packs d'agents NAIOM (Léa, Emma, Nina, Sacha, Victor, Jules) et a demandé
+d'auditer leur contenu avant de choisir quoi intégrer. Les packs ont été transférés sur le serveur,
+extraits et lus sans être exécutés.
+
+### Ce qui a été décidé
+
+- **Adopter Léa** : son prompt est le plus complet (formats, frameworks, carrousels).
+- **Adapter Jules et Victor** quand des calls seront disponibles.
+- **Ne pas adopter le pipeline de Sacha** : `prospection_wifi` est plus complet (10 étapes,
+  scoring, Hunter, Brevo, terrain).
+- **Différer Emma** (Arcads payant, aucune publication réelle) et **Nina** (scraping fragile).
+- **Ne pas faire tourner la plateforme Next.js** comme cœur du système : Anthropic uniquement,
+  pas de licence, pas de publication Meta/Brevo/commentaires.
+- **FenuaFact** : persona principal = artisan BTP seul/2-5 ; espaces verts et mécanique auto en
+  secondaires ; TPE/PME plus tard (v0.1 mono-utilisateur) ; « patenté » = statut, pas persona.
+
+### Ce qui a été produit
+
+| Élément | Emplacement |
+|---|---|
+| Six prompts consolidés + matrice | [`agents/README.md`](../agents/README.md) (hors dépôt) |
+| Skill DSH de rédaction sociale | `.dsh/skills/social-content` (hors dépôt) |
+| Générateur markdown → PNG, thèmes WaveFi/FenuaFact | `/root/workspace/tools/carousels/` (hors dépôt) |
+| Brief de marque WaveFi | [`wavefi/brand.md`](../wavefi/brand.md) |
+| Brief de marque FenuaFact | [`fenuafact/brand.md`](../fenuafact/brand.md) |
+| Carrousel WaveFi + légende | [`wavefi/05_Marketing…/carrousels/2026-12-05-wifi-qui-raconte/`](../wavefi/05_Marketing_et_Communication/2_Reseaux_Sociaux/carrousels/2026-12-05-wifi-qui-raconte/) |
+| Carrousel FenuaFact + légende | [`fenuafact/marketing/carrousels/2026-12-05-devis-whatsapp/`](../fenuafact/marketing/carrousels/2026-12-05-devis-whatsapp/) |
+| Sauvegarde du dépôt outils (bundle) | [`outils/`](../outils/README.md) |
+
+### État
+
+- Documents commités et poussés : `600c1b3`.
+- Outils : dépôt local `outils-kaiweb`, commit `bf19168`, bundle publié dans `outils/`.
+  Dépôt GitHub dédié non encore créé (clé `outils_ push` prête).
+- **Aucune publication** : les carrousels sont des brouillons soumis à validation.
+- Point ouvert : le téléphone de WaveFi diverge entre le README (`87 70 01 79`) et la page
+  Facebook (`87 07 70 19`).
+
+### Prochaine session
+
+Lire le `SESSION_SUIVANTE.md` du projet concerné :
+[WaveFi](../wavefi/ops/SESSION_SUIVANTE.md) · [FenuaFact](../fenuafact/ops/SESSION_SUIVANTE.md).
