@@ -5,7 +5,7 @@
 > Entité en cours de constitution : **SASU KAIWEB MARKETING** (marque commerciale **WaveFi**).
 > Solution de Wi-Fi marketing validée par la **DGEN** (Direction générale de l'économie numérique) en Polynésie française.
 
-Liens utiles : [guide global de l'espace de travail](../../README.md) · [identité de l'agent](../../persona-hotumana.md).
+Liens utiles : [guide global de l'espace de travail](../../../README.md) · [identité de l'agent](../../../persona-hotumana.md).
 
 ---
 
@@ -174,7 +174,7 @@ rédaction et enrichissement des e-mails. Il se pilote **à la main**, étape pa
 - L'agent de code (`src/`, `app.py`) est archivé dans `Archives/legacy-agent/` et n'est pas exécuté.
 
 > Les tâches cron historiques appellent `workspace/ops/...` ; un lien symbolique `workspace/ops`
-> pointe vers ce dossier. La migration est décrite dans le [README global](../../README.md).
+> pointe vers ce dossier. La migration est décrite dans le [README global](../../../README.md).
 
 ---
 
