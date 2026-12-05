@@ -6,8 +6,8 @@ skill `social-content`), en attendant la création du dépôt GitHub dédié.
 | Élément | Valeur |
 |---|---|
 | Bundle | `kaiweb-outils-2026-12-05.bundle` |
-| Commit | `bf19168` |
-| Taille | 66 Ko |
+| Commit | `7fdd046` |
+| Taille | 67 Ko |
 | Contenu | `agents/`, `carousels/`, `skills/social-content/`, `install.sh` |
 
 ## Récupérer sur le PC
